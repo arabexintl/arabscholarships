@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arab Scholarships | Arabex International</title>
-<meta name="description" content="Choose where you want to study in the Arab world. Programs, guides and application help for Saudi Arabia and Qatar, with the UAE coming soon.">
+<meta name="description" content="Choose where you want to study in the Arab world. Scholarships, guides and application help for Saudi Arabia, Qatar, the UAE and Kuwait, with Oman coming soon.">
 <meta name="theme-color" content="#1B0F45">
 <link rel="canonical" href="https://arabexinternational.com/arabscholarships/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -68,8 +68,8 @@ footer p{flex-basis:100%;margin-top:8px}
  .title{padding-top:min(7vh,64px)}
  .title p{font-size:1.15rem;margin-top:20px}
  .dock{padding-block:120px 28px}
- .dock ul{grid-template-columns:repeat(3,1fr);gap:14px;align-items:end}
- .pick{min-height:60px;font-size:1.2rem;padding:17px 22px}.more>div{padding-inline:22px}
+ .dock ul{grid-template-columns:repeat(5,1fr);gap:12px;align-items:end}
+ .pick{min-height:60px;font-size:1.08rem;padding:15px 18px;flex-direction:column;gap:2px}.go{padding-inline:8px;font-size:.95rem}
  .about{grid-template-columns:5fr 6fr;gap:60px;padding-block:96px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -90,16 +90,24 @@ footer p{flex-basis:100%;margin-top:8px}
   </div>
   <div class="dock"><ul>
     <li data-k="sa" class="on">
-      <button class="pick" type="button" aria-expanded="true" aria-controls="more-sa">Study in Saudi <small>Available now</small></button>
+      <button class="pick" type="button" aria-expanded="true" aria-controls="more-sa">Study in Saudi <small>Diploma to PhD</small></button>
       <div class="more" id="more-sa"><div><p>Search nearly 2,900 programs, follow the guide from documents to visa, and get help applying.</p><a class="go" href="studyinsaudi/">Open Study in Saudi</a></div></div>
     </li>
     <li data-k="qa">
-      <button class="pick" type="button" aria-expanded="false" aria-controls="more-qa">Study in Qatar <small>Available now</small></button>
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-qa">Study in Qatar <small>School, master’s, PhD</small></button>
       <div class="more" id="more-qa"><div><p>Compare school and graduate scholarships, check the deadlines and requirements, and get help applying.</p><a class="go" href="studyinqatar/">Open Study in Qatar</a></div></div>
     </li>
     <li data-k="ae">
-      <button class="pick" type="button" aria-expanded="false" aria-controls="more-ae">Study in UAE <small>Coming soon</small></button>
-      <div class="more" id="more-ae"><div><p>We are preparing the programs and the application guide.</p><a class="go" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20UAE%20is%20ready." target="_blank" rel="noopener">Ask about the UAE on WhatsApp</a></div></div>
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-ae">Study in UAE <small>Degree and PhD</small></button>
+      <div class="more" id="more-ae"><div><p>Compare four universities in Sharjah, Abu Dhabi and Dubai, check who can apply, and get help applying.</p><a class="go" href="studyinuae/">Open Study in UAE</a></div></div>
+    </li>
+    <li data-k="kw">
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-kw">Study in Kuwait <small>Degree or Arabic</small></button>
+      <div class="more" id="more-kw"><div><p>See the Kuwait University scholarships for a degree or for Arabic, and how nomination through your country works.</p><a class="go" href="studyinkuwait/">Open Study in Kuwait</a></div></div>
+    </li>
+    <li data-k="om">
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-om">Study in Oman <small>Coming soon</small></button>
+      <div class="more" id="more-om"><div><p>We are confirming which scholarships are open to international students this year.</p><a class="go" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20Oman%20is%20ready." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
     </li>
   </ul></div>
 </section>
@@ -121,14 +129,14 @@ footer p{flex-basis:100%;margin-top:8px}
 </footer>
 <script>
 (()=>{
-const DOTS={"sa":[0.42,40,98,1,41,96,2,41,106,2,42,96,13,43,94,15,44,94,17,45,93,22,46,93,26,47,91,30,48,90,33,49,88,35,50,88,35,51,87,36,52,87,36,53,86,36,54,86,35,55,85,30,56,85,29,57,83,30,58,82,30,59,80,30,60,81,28,61,78,30,62,79,29,63,77,30,64,77,29,65,76,28,66,75,28,67,73,29,68,73,27,69,73,26,70,76,17,71,76,15,72,78,11,73,77,10,74,77,9,75,75,9,76,79,3],"qa":[0.13,189,357,1,190,356,4,191,355,5,192,355,5,193,354,6,194,354,5,195,353,5,196,353,5,197,353,4,198,353,5,199,353,4,200,353,3],"ae":[0.2,114,248,7,115,242,12,116,241,14,117,239,15,118,239,16,119,237,17,120,236,1,120,239,15,121,235,1,121,245,1,121,247,8,122,249,6,123,248,6,124,249,5,125,249,6,126,251,5,127,250,5,128,252,3,129,252,1,130,252,1],"rest":[0.75,-1,55,1,0,55,3,1,55,3,2,55,5,3,55,6,4,55,8,5,56,7,6,58,6,7,60,4,8,61,4,9,62,3,10,63,3,11,64,2,12,31,2,12,65,2,13,31,2,13,35,4,13,64,3,14,31,11,14,44,1,14,65,2,15,30,12,15,43,3,15,55,1,15,64,3,16,30,12,16,44,3,16,55,2,17,28,19,17,57,1,18,29,19,18,57,4,19,29,18,19,56,7,20,-16,1,20,30,17,20,56,9,21,-17,10,21,31,16,21,55,12,22,-21,1,22,-18,11,22,31,17,22,55,13,23,-21,14,23,31,17,23,55,15,24,-20,13,24,31,18,24,61,11,25,-20,13,25,30,17,25,63,9,26,-20,13,26,5,3,26,31,16,26,68,5,27,-20,12,27,3,5,27,28,19,27,69,3,28,-20,13,28,2,8,28,27,20,28,69,5,29,-21,13,29,0,11,29,24,22,29,69,5,30,-20,13,30,-1,14,30,23,22,30,69,5,31,-20,12,31,-3,17,31,16,3,31,20,24,31,68,4,32,-19,12,32,-4,48,32,68,2,33,-18,10,33,-5,47,34,-17,59,35,-17,58,36,-15,56,37,-15,55,38,-13,52,38,40,1,39,-12,52,39,41,1,39,52,4,40,-11,55,40,51,5,41,-11,32,41,23,16,41,40,3,41,49,6,42,-11,29,42,23,8,42,35,1,42,40,3,42,47,8,43,-10,27,43,23,3,43,39,15,44,-9,23,44,41,11,45,-8,19,45,39,12,46,-7,19,46,40,10,47,-7,2,47,-2,14,47,39,11,48,1,11,48,40,10,49,3,2,49,6,6,49,40,1,49,42,6]};
+const DOTS={"sa":[0.42,40,98,1,41,96,2,41,106,2,42,96,13,43,94,15,44,94,17,45,93,22,46,93,26,47,91,30,48,90,33,49,88,35,50,88,35,51,87,36,52,87,36,53,86,36,54,86,35,55,85,30,56,85,29,57,83,30,58,82,30,59,80,30,60,81,28,61,78,30,62,79,29,63,77,30,64,77,29,65,76,28,66,75,28,67,73,29,68,73,27,69,73,26,70,76,17,71,76,15,72,78,11,73,77,10,74,77,9,75,75,9,76,79,3],"qa":[0.13,189,357,1,190,356,4,191,355,5,192,355,5,193,354,6,194,354,5,195,353,5,196,353,5,197,353,4,198,353,5,199,353,4,200,353,3],"ae":[0.2,114,248,7,115,242,12,116,241,14,117,239,15,118,239,16,119,237,17,120,236,1,120,239,15,121,235,1,121,245,1,121,247,8,122,249,6,123,248,6,124,249,5,125,249,6,126,251,5,127,250,5,128,252,3,129,252,1,130,252,1],"kw":[0.17,168,247,4,169,245,5,170,245,4,171,240,8,172,240,7,173,240,5,174,241,6,175,240,5,175,246,1,176,241,4,177,241,2],"om":[0.3,56,170,2,57,168,8,58,168,8,59,167,9,60,167,12,61,165,14,62,165,15,63,164,16,64,166,16,65,168,13,66,171,11,67,172,9,68,173,10,69,172,11,70,173,11,71,172,11,72,173,12,73,172,12,74,172,13,75,170,14,76,170,13,77,169,12,78,170,10,79,169,9,80,170,4,81,169,4,82,170,2,83,170,1,86,169,1,87,168,1],"rest":[0.75,-1,55,1,0,55,3,1,55,3,2,55,5,3,55,6,4,55,8,5,56,7,6,58,6,7,60,4,8,61,4,9,62,3,10,63,3,11,64,2,12,31,2,12,65,2,13,31,2,13,35,4,13,64,3,14,31,11,14,44,1,14,65,2,15,30,12,15,43,3,15,55,1,15,64,3,16,30,12,16,44,3,16,55,2,17,28,19,17,57,1,18,29,19,18,57,4,19,29,18,19,56,7,20,-16,1,20,30,17,20,56,9,21,-17,10,21,31,16,21,55,12,22,-21,1,22,-18,11,22,31,17,22,55,13,23,-21,14,23,31,17,23,55,12,24,-20,13,24,31,18,24,61,6,25,-20,13,25,30,17,25,63,3,26,-20,13,26,5,3,26,31,16,27,-20,12,27,3,5,27,28,19,28,-20,13,28,2,8,28,27,20,29,-21,13,29,0,11,29,24,22,30,-20,13,30,-1,14,30,23,22,31,-20,12,31,-3,17,31,16,3,31,20,24,32,-19,12,32,-4,48,33,-18,10,33,-5,47,34,-17,59,35,-17,58,36,-15,56,37,-15,55,38,-13,52,38,40,1,39,-12,52,39,41,1,39,52,2,40,-11,55,40,51,4,41,-11,32,41,23,16,41,40,3,41,49,6,42,-11,29,42,23,8,42,35,1,42,40,3,42,47,8,43,-10,27,43,23,3,43,39,15,44,-9,23,44,41,11,45,-8,19,45,39,12,46,-7,19,46,40,10,47,-7,2,47,-2,14,47,39,11,48,1,11,48,40,10,49,3,2,49,6,6,49,40,1,49,42,6]};
 const R=Math.PI/180,cv=document.getElementById('globe'),g=cv.getContext('2d'),items=[...document.querySelectorAll('.dock li')];
 const still=matchMedia('(prefers-reduced-motion:reduce)');
 const vec=(lo,la)=>[Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)];
 const pts={};
 for(const k in DOTS){const a=DOTS[k],s=a[0],o=pts[k]=[];for(let i=1;i<a.length;i+=3){const la=a[i]*s,q=s/Math.cos(la*R);for(let j=0;j<a[i+2];j++)o.push(vec((a[i+1]+j+(a[i]&1)/2)*q,la));}o.size=s*R*.36;}
 // lon, lat, camera distance; beacon stands on the capital
-const V={sa:{c:[45.5,23.2,.62],b:[46.7,24.7],n:'Saudi Arabia'},qa:{c:[51.5,25.05,.115],b:[51.5,25.3],n:'Qatar'},ae:{c:[54.3,24.1,.2],b:[54.4,24.4],n:'UAE'}};
+const V={sa:{c:[45.5,23.2,.62],b:[46.7,24.7],n:'Saudi Arabia'},qa:{c:[51.5,25.05,.115],b:[51.5,25.3],n:'Qatar'},ae:{c:[54.3,24.1,.2],b:[54.4,24.4],n:'UAE'},kw:{c:[47.65,28.95,.17],b:[47.98,29.37],n:'Kuwait'},om:{c:[56.4,20.6,.42],b:[58.4,23.6],n:'Oman'}};
 for(const k in V)V[k].bv=vec(...V[k].b);
 const FROM=[[76,10],[106.8,-6.2],[3.4,6.5],[29,41],[69,34.5],[36.8,-1.3],[90.4,23.8],[2.3,48.8]].map(p=>vec(...p));
 let W=0,H=0,cx=0,cy=0,F=0,cur='sa',cam=[30,12,1.9],from=cam,to=V.sa.c,t0=0,px=0,py=0,vis=true,hits=[],fly=1;
@@ -138,7 +146,7 @@ const look=()=>{L=(cam[0]+px)*R;sl=Math.sin((cam[1]+py)*R);cl=Math.cos((cam[1]+p
 const rot=v=>{const s=Math.sin(L),c=Math.cos(L),x=v[0]*c-v[2]*s,m=v[2]*c+v[0]*s;return[x,v[1]*cl-m*sl,v[1]*sl+m*cl];};
 const pr=p=>{const z=p[2]-1,d=cam[2]+p[1]*st-z*ct;if(d<.02)return null;const s=F/d;return[cx+p[0]*s,cy-(p[1]*ct+z*st)*s,s];};
 function size(){const r=cv.getBoundingClientRect(),tb=[...document.querySelectorAll('.title h1 span,.title p')].map(e=>{const q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect();}),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
- const wide=W>=860;box=[Math.min(...tb.map(q=>q.left))-r.left-24,tb[0].top-r.top-8,Math.max(...tb.map(q=>q.right))-r.left+24,tb[2].bottom-r.top+20];V.qa.c[2]=wide?.19:.115;V.ae.c[2]=wide?.26:.2;cx=wide?W*.62:W*.5;
+ const wide=W>=860;box=[Math.min(...tb.map(q=>q.left))-r.left-24,tb[0].top-r.top-8,Math.max(...tb.map(q=>q.right))-r.left+24,tb[2].bottom-r.top+20];V.qa.c[2]=wide?.19:.115;V.ae.c[2]=wide?.26:.2;V.kw.c[2]=wide?.23:.17;cx=wide?W*.62:W*.5;
  const top=document.querySelector('.title').getBoundingClientRect().bottom-r.top,bot=document.querySelector('.dock ul').getBoundingClientRect().top-r.top;
  cy=wide?H*.56:(top+bot)/2+22;F=wide?Math.min(W*.62,H*.95):W*.78;}
 function star(x,y,r,a){g.beginPath();for(let i=0;i<16;i++){const q=i&1?r*.765:r,e=a+i*Math.PI/8;g.lineTo(x+Math.cos(e)*q,y+Math.sin(e)*q*.62);}g.closePath();}
@@ -152,8 +160,8 @@ function draw(now){
  g.strokeStyle='rgba(255,205,150,.05)';for(const w of [84,72,61,51,42,34,27,21,15,10]){g.lineWidth=w;g.stroke();}g.fillStyle=gr;g.fill();
  g.strokeStyle='rgba(255,226,190,.9)';g.lineWidth=1.5;g.stroke();
  const seen=p=>p[1]*C[1]+p[2]*C[2]>1.0005;
- const col={rest:'rgba(206,180,255,.42)',sa:'#FFD3A6',qa:'#FFD3A6',ae:'#FFD3A6'};
- for(const k of ['rest','sa','ae','qa']){const on=k===cur;g.fillStyle=on?'#fff':col[k];g.globalAlpha=k==='rest'||on?1:.62;g.beginPath();
+ const col={rest:'rgba(206,180,255,.42)',sa:'#FFD3A6',qa:'#FFD3A6',ae:'#FFD3A6',kw:'#FFD3A6',om:'#FFD3A6'};
+ for(const k of ['rest','sa','om','ae','qa','kw']){const on=k===cur;g.fillStyle=on?'#fff':col[k];g.globalAlpha=k==='rest'||on?1:.62;g.beginPath();
   for(const v of pts[k]){const p=rot(v);if(!seen(p))continue;const q=pr(p);if(!q||q[0]<-9||q[0]>W+9||q[1]>H+9||under(q[0],q[1]))continue;const far=Math.hypot(Math.max(box[0]-q[0],0,q[0]-box[2]),Math.max(box[1]-q[1],0,q[1]-box[3])),r=Math.max(.7,Math.min(pts[k].size*q[2],7))*Math.min(1,.25+far/(W>=860?130:30));g.moveTo(q[0]+r,q[1]);g.ellipse(q[0],q[1],r,r*.72,0,0,7);}
   g.fill();}
  g.globalAlpha=1;
@@ -165,12 +173,12 @@ function draw(now){
    if(q&&prev){const k=head-e,al=(still.matches?.35:.13+(k>0&&k<.28?(1-k/.28)*.87:0))*fly;g.strokeStyle='rgba(255,214,160,'+al.toFixed(3)+')';g.lineWidth=k>0&&k<.28?2.2:1;g.beginPath();g.moveTo(prev[0],prev[1]);g.lineTo(q[0],q[1]);g.stroke();}prev=q;}});
  // beacons
  hits=[];const wide=W>=860;
- for(const k in V){const p=rot(V[k].bv);if(!seen(p))continue;const a=pr(p);if(!a||under(a[0],a[1]))continue;const on=k===cur,hh=cam[2]*(on?.3:.13)*(on?fly:1),b=pr(p.map(x=>x*(1+hh)));if(!b)continue;
+ for(const k in V){const p=rot(V[k].bv);if(!seen(p))continue;const a=pr(p);if(!a||under(a[0],a[1]))continue;const on=k===cur,hh=cam[2]*(on?(wide||k!=='om'?.3:.17):.13)*(on?fly:1),b=pr(p.map(x=>x*(1+hh)));if(!b)continue;
   const l=g.createLinearGradient(a[0],a[1],b[0],b[1]);l.addColorStop(0,on?'#FF5C93':'#FFB366');l.addColorStop(1,'rgba(255,255,255,'+(on?.95:.5)+')');
   g.strokeStyle=l;g.lineWidth=on?3.5:1.5;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
   const rr=on?(k==='sa'?(wide?26:18):(wide?17:12)):7;g.lineWidth=on?2:1.2;g.strokeStyle=on?'#FF5C93':'#FFB366';star(a[0],a[1],rr,still.matches?0:now/6000);g.stroke();if(on){star(a[0],a[1],rr*.5,still.matches?0:-now/6000);g.fillStyle='#FF5C93';g.fill();}
   hits.push([k,(a[0]+b[0])/2,(a[1]+b[1])/2]);
-  if(on||!under(b[0]-50,b[1]-12)&&cam[2]<.45&&Math.abs(a[0]-cx)<W*.45){g.font=(on?'700 '+(wide?22:17):'500 13')+'px Alexandria,system-ui,sans-serif';g.textAlign='center';g.lineJoin='round';g.lineWidth=5;g.strokeStyle='rgba(43,18,96,.75)';const y=b[1]-9;g.strokeText(V[k].n,b[0],y);g.fillStyle='#fff';g.fillText(V[k].n,b[0],y);}}
+  if(on||!under(b[0]-50,b[1]-12)&&cam[2]<(wide?.45:.3)&&Math.abs(a[0]-cx)<W*.45){g.font=(on?'700 '+(wide?22:17):'500 13')+'px Alexandria,system-ui,sans-serif';g.textAlign='center';g.lineJoin='round';g.lineWidth=5;g.strokeStyle='rgba(43,18,96,.75)';const y=b[1]-9;g.strokeText(V[k].n,b[0],y);g.fillStyle='#fff';g.fillText(V[k].n,b[0],y);}}
 }
 let raf=0,last=0;
 function tick(now){raf=0;if(!vis)return;const k=still.matches?1:Math.min(1,(now-t0)/1700),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
