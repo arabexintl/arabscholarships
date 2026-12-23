@@ -5611,7 +5611,7 @@ class Component extends DCLogic {
         { k: "ask1", icon: "🎓", msg: "Hello Arabex International, I want to apply to study in Saudi Arabia." },
         { k: "ask2", icon: "🏫", msg: "Hello Arabex International, I would like help finding a suitable university in Saudi Arabia." },
         { k: "ask3", icon: "📄", msg: "Hello Arabex International, I need help with my documents." },
-        { k: "ask4", icon: "🌐", msg: "Hello Arabex International, I need certified Arabic translation." },
+        { k: "ask4", icon: "🌐", msg: "Hello Arabex International, I need professional Arabic translation." },
         { k: "ask5", icon: "❓", msg: "Hello Arabex International, I have a question about studying in Saudi Arabia." }
       ].map(o => ({ icon: o.icon, label: t[o.k] || "", href: "https://wa.me/" + this.num() + "?text=" + encodeURIComponent(o.msg) })),
       cmItems: ["cm1","cm2","cm3","cm4","cm5","cm6","cm7"].map((k, i) => ({ n: (i + 1 < 10 ? "0" : "") + (i + 1), v: t[k] || "" })),
