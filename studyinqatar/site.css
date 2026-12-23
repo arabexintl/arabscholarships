@@ -190,7 +190,9 @@ footer{background:var(--deep);color:var(--white)}
 footer::before{content:"";display:block;margin-top:-1px;height:34px;--t:26px;background:var(--white);clip-path:var(--teeth-b)}
 .foot{padding:44px var(--gut) 48px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(32px,6vw,88px)}
 footer p{max-width:66ch}
+footer .credit{grid-column:1/-1;max-width:none;font-size:.92rem}
 footer ul{list-style:none}
+footer .credit a{gap:.3em}
 footer a{color:var(--white);display:inline-flex;align-items:center;min-height:44px}
 footer a:hover{color:var(--sand)}
 footer :focus-visible{outline-color:var(--white)}
