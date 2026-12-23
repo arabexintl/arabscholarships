@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arab Scholarships | Arabex International</title>
 <meta name="description" content="Choose where you want to study in the Arab world. Programs, guides and application help for Saudi Arabia, with Qatar and the UAE coming soon.">
-<meta name="theme-color" content="#232B5E">
+<meta name="theme-color" content="#1B0F45">
 <link rel="canonical" href="https://arabexinternational.com/arabscholarships/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -22,125 +22,173 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Serif:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--indigo:#232B5E;--land:#3A4580;--blue:#3346A8;--mist:#D9DDF0;--amber:#F2C46D;--ink:#1D2135;--muted:#565C75;--line:#DDE0EC}
+:root{--night:#1B0F45;--violet:#4B1D80;--rose:#D9437F;--apricot:#FFB366;--sand:#FFE9D2;--lilac:#D6C8F5}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 'IBM Plex Sans',system-ui,sans-serif}
-h1,h2,h3{font-family:'IBM Plex Serif',Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
-p{margin:0}
-a{color:var(--blue);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px}
-.bar img{display:block;width:140px;height:auto}
-.bar .chat{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.hero{background:var(--indigo);color:#fff;overflow:hidden}
-.hero .wrap{padding-block:40px 28px}
-.hero h1{font-size:clamp(2.4rem,6vw,4.1rem);letter-spacing:-.015em}
-.hero .lead{margin-top:16px;max-width:42ch;color:var(--mist);font-size:1.1rem}
-.map{display:block;width:100%;height:auto;margin-top:24px}
-.land path{fill:var(--land);stroke:var(--indigo);stroke-width:1.5}
-.map a{text-decoration:none}
-.map .sa{fill:#fff;stroke:var(--indigo);stroke-width:1.5;transition:fill .2s}
-.map a:hover .sa,.map a:focus-visible .sa{fill:#DCE1FA}
-.map a:hover .soon,.map a:focus-visible .soon{fill:#fff}
-.map .soon{fill:var(--amber);stroke:var(--indigo);stroke-width:1.5;transition:fill .2s}
-.map .lead-line{stroke:var(--amber);stroke-width:1.5;fill:none}
-.map text{font-family:'IBM Plex Serif',Georgia,serif;font-weight:600}
-.map .st{font-family:'IBM Plex Sans',system-ui,sans-serif;font-weight:500}
-.places{padding-block:52px 60px}
-.places h2{font-size:clamp(1.6rem,3.4vw,2.1rem)}
-.saudi{margin-top:24px;padding-block:26px 30px;border-top:4px solid var(--blue)}
-.saudi h3{font-size:clamp(1.7rem,4vw,2.4rem);color:var(--indigo)}
-.saudi p{margin-top:12px;max-width:62ch}
-.btn{display:inline-flex;align-items:center;min-height:52px;margin-top:22px;padding:0 24px;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
-.btn:hover{background:var(--indigo)}
-.next{display:grid;border-top:1px solid var(--line)}
-.next>div{padding-block:24px;border-bottom:1px solid var(--line)}
-.next h3{font-size:1.35rem;color:var(--indigo)}
-.next p{margin-top:6px;color:var(--muted);max-width:46ch}
-.next a{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600}
-.about{background:#F0F2FA}
-.about .wrap{padding-block:44px;display:grid;gap:18px}
-.about h2{font-size:1.5rem;color:var(--indigo)}
-.about p+p{margin-top:12px}
-.about p{max-width:66ch}
-footer{background:var(--indigo);color:var(--mist);font-size:.95rem}
-footer .wrap{padding-block:30px;display:flex;flex-wrap:wrap;gap:4px 28px}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;background:var(--night);color:#fff;font:400 16px/1.6 Alexandria,system-ui,sans-serif}
+h1,h2,p,ul{margin:0;padding:0}
+a{color:var(--apricot);text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.stage{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;background:linear-gradient(#1B0F45 0%,#4B1D80 34%,#D9437F 62%,#FFB366 80%)}
+#globe{position:absolute;inset:0;width:100%;height:100%}
+.bar,.title,.dock{position:relative;width:100%;max-width:1240px;margin-inline:auto;padding-inline:20px}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:16px}
+.logo{display:block;background:#fff;border-radius:14px;padding:6px 8px;line-height:0}
+.logo img{width:112px;height:auto}
+.chat{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:500}
+.title{pointer-events:none;padding-top:22px}
+.title h1{font-weight:700;font-size:clamp(2.35rem,10.6vw,5.4rem);line-height:1.02;letter-spacing:-.035em}
+.title h1 span{display:block}
+.title p{margin-top:14px;max-width:34ch;color:var(--sand);font-weight:400}
+.dock{margin-top:auto;padding-block:min(46vw,250px) 16px}
+.dock ul{list-style:none;display:grid;gap:8px}
+.dock li{background:#46258A;border-radius:18px;overflow:hidden}
+.dock li.on{background:#fff;color:var(--night)}
+.pick{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:13px 18px;font-weight:600;font-size:1.06rem}
+.pick:focus-visible{outline:3px solid var(--apricot);outline-offset:-5px;border-radius:18px}
+.pick small{font-weight:400;font-size:.84rem;color:var(--apricot)}
+.on .pick small{color:#A32A60}
+.more{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),visibility .45s}
+.on .more{grid-template-rows:1fr;visibility:visible}
+.more>div{overflow:hidden;padding-inline:18px}
+.more p{font-size:.95rem;line-height:1.55}
+.go{display:flex;align-items:center;justify-content:center;min-height:50px;margin:14px 0 18px;padding:0 20px;border-radius:12px;background:var(--night);color:#fff;font-weight:600;text-decoration:none}
+.go:hover{background:var(--violet)}
+.about{max-width:1240px;margin:auto;padding:64px 20px;display:grid;gap:24px}
+.about h2{font-size:clamp(1.6rem,5vw,2.6rem);font-weight:700;letter-spacing:-.025em;line-height:1.12}
+.about p{max-width:60ch;color:var(--lilac)}
+.about p+p{margin-top:16px}
+footer{max-width:1240px;margin:auto;padding:22px 20px 40px;display:flex;flex-wrap:wrap;gap:0 26px;font-size:.92rem;color:var(--lilac)}
 footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
 footer p{flex-basis:100%;margin-top:8px}
 @media(min-width:860px){
- .hero .wrap{display:grid;grid-template-columns:5fr 6fr;align-items:center;gap:40px;padding-block:36px}
- .map{margin:0}
- .next{grid-template-columns:1fr 1fr;column-gap:48px}
- .about .wrap{grid-template-columns:5fr 7fr;gap:40px}
+ .bar{padding-top:24px}.logo img{width:136px}
+ .title{padding-top:min(7vh,64px)}
+ .title p{font-size:1.15rem;margin-top:20px}
+ .dock{padding-block:120px 28px}
+ .dock ul{grid-template-columns:repeat(3,1fr);gap:14px;align-items:end}
+ .pick{min-height:60px;font-size:1.2rem;padding:17px 22px}.more>div{padding-inline:22px}
+ .about{grid-template-columns:5fr 6fr;gap:60px;padding-block:96px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<noscript><style>.more{grid-template-rows:1fr;visibility:visible}</style></noscript>
 </head>
 <body>
-<header class="bar"><div class="wrap">
-  <a href="https://arabexinternational.com/"><img src="arabex-logo.png" width="480" height="173" alt="Arabex International"></a>
-  <a class="chat" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20I%20would%20like%20help%20with%20studying%20in%20the%20Arab%20world." target="_blank" rel="noopener">WhatsApp us</a>
-</div></header>
 <main>
-<section class="hero"><div class="wrap">
+<section class="stage">
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div class="bar">
+    <a class="logo" href="https://arabexinternational.com/"><img src="arabex-logo.png" width="480" height="173" alt="Arabex International"></a>
+    <a class="chat" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20I%20would%20like%20help%20with%20studying%20in%20the%20Arab%20world." target="_blank" rel="noopener">WhatsApp us</a>
+  </div>
+  <div class="title">
+    <h1><span>Arab</span> <span>Scholarships</span></h1>
+    <p>Pick a country. We help you get there.</p>
+  </div>
+  <div class="dock"><ul>
+    <li data-k="sa" class="on">
+      <button class="pick" type="button" aria-expanded="true" aria-controls="more-sa">Study in Saudi <small>Available now</small></button>
+      <div class="more" id="more-sa"><div><p>Search nearly 2,900 programs, follow the guide from documents to visa, and get help applying.</p><a class="go" href="studyinsaudi/">Open Study in Saudi</a></div></div>
+    </li>
+    <li data-k="qa">
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-qa">Study in Qatar <small>Coming soon</small></button>
+      <div class="more" id="more-qa"><div><p>We are preparing the programs and the application guide.</p><a class="go" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20Qatar%20is%20ready." target="_blank" rel="noopener">Ask about Qatar on WhatsApp</a></div></div>
+    </li>
+    <li data-k="ae">
+      <button class="pick" type="button" aria-expanded="false" aria-controls="more-ae">Study in UAE <small>Coming soon</small></button>
+      <div class="more" id="more-ae"><div><p>We are preparing the programs and the application guide.</p><a class="go" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20UAE%20is%20ready." target="_blank" rel="noopener">Ask about the UAE on WhatsApp</a></div></div>
+    </li>
+  </ul></div>
+</section>
+<section class="about">
+  <h2>From your first question to your arrival</h2>
   <div>
-    <h1>Arab Scholarships</h1>
-    <p class="lead">Choose the country where you want to study. We help you find a program, prepare your documents and apply.</p>
+    <p>Arabex guides you to suitable programs, translates your documents and helps you complete your application. We charge a service fee for this help.</p>
+    <p>We are independent. Universities and governments make every admission decision, and nobody can guarantee you a seat.</p>
   </div>
-  <svg class="map" viewBox="0 0 600 512" role="group" aria-label="Map of the Arabian Peninsula with links to each country">
-    <g class="land" aria-hidden="true"><path d="M438.5,411.8L426.8,416.1L423.7,418L420.9,420.4L418.8,423.4L417.3,428.6L418.4,433.4L418.3,435.9L415.3,437.6L412.4,438.8L409.3,440.6L407.4,441.1L405.8,442.6L404,443.6L397.4,446.3L390.2,448.4L378.9,450.9L374.4,453.5L370.5,455.4L364.3,455.9L356,458.5L351.4,460.5L345.6,463.8L344.3,464.9L343.3,467.3L341.6,469.5L338,472.9L335.4,474.7L333.7,474.8L330.3,475.7L326.3,475.9L319.6,474.7L317.9,475.6L316.4,476.9L311.3,479.3L306,484L302.1,485.3L295.9,486.8L291.5,488.7L288.6,489.5L284.9,490L277.9,489.7L271.3,490.5L265.2,491.8L262.3,494.3L259,498.3L253.6,499.9L252.4,501.4L250.7,504.3L247.3,505.1L244.1,505.6L240.9,504.3L234.8,507.8L232.5,508.4L229.1,508.5L226.6,509.3L224.8,509.1L222.6,507.7L217.9,506L214.5,507.1L214.2,503.8L208.5,493.5L209.7,484.5L209.7,483.3L208.6,479.3L205.2,475.6L205.3,471L204.1,467.7L203.3,464.3L203.5,463.3L203.6,462.5L201.9,457.3L201.3,456.2L201.1,455.1L201.6,454.3L201.6,453.2L200.7,451.7L199.8,448.5L195.1,446.2L196.1,443.9L197,444.7L198.2,445.4L198.4,443.9L198.4,442.8L196.5,435.9L199.3,426.8L198.4,418.5L202.8,415.2L203.9,414.2L204.6,413.3L205.6,411.4L207,410.8L207.5,408.8L207.4,407.8L206.5,406.9L205.8,404.6L206.1,401.7L206.3,400.4L206.7,398.2L208.3,397.4L208.7,396.7L207.5,395.3L207.6,394.4L210.2,392L211.2,391.3L212.9,390.6L214.2,390.6L215.7,391L217.1,391.7L218.3,392.9L219.8,394.3L221.9,394.8L223.3,394.6L224.6,395.3L225.5,394.9L226.7,394.2L228.4,394.3L230.1,393.4L234.7,393.1L239.2,393.3L243.9,392.6L248.6,392.7L253.2,392.8L254.3,392.9L255.3,393.3L259.3,395.4L262.3,395.8L268.3,396.4L274.8,397L280.4,397.6L285.2,397.1L289.1,396.6L290.1,396.7L291.3,398L293.7,401.3L295.9,404.3L299.9,404.5L302.4,403.3L305.2,401.7L306.8,400.4L308.8,395.5L310,392.2L312.9,388.6L315.3,385.5L318.6,381.5L320.4,379.3L323.9,374.8L327.2,373.1L333.7,369.8L340,366.5L344.2,364.4L347.7,363.4L353.6,362.6L360.5,361.6L367.4,360.6L374.8,359.6L383.1,358.4L388.7,357.6L395.9,356.6L401.9,355.7L407.2,355L412.7,354.2L413.8,356.6L414.8,359.1L415.8,361.6L416.9,364L417.9,366.5L418.9,369L420,371.4L421,373.9L422,376.3L423.1,378.8L424.1,381.2L425.1,383.7L426.1,386.1L427.2,388.6L428.2,391L429.2,393.5L430.2,395.9L431.9,396.6L432.9,398.9L434.3,402.1L435.8,405.3L437.2,408.5ZM193.5,444.4L192.8,445L192.6,444L193,441.9L193.8,441.3L194.4,442.9L194.1,443.7ZM197.4,483L195.9,483.7L196.9,481.8L198,481.4L198.3,481.5ZM198.2,476.6L197.8,477.1L197.4,477L196,475.7L197.6,474.3L198.4,475.6ZM454.4,508.6L455.9,508.9L458,508L464.3,507.9L471.8,510.6L470.4,511.3L469.6,512.3L466.3,513.2L462.9,515.2L453.3,516.2L450.6,515.6L448.2,513.7L443.9,511.1L445.6,509.4L446,508.7L446.6,508L449.1,506.7L451.5,506.9Z"/><path d="M570.2,323.9L568.7,324.3L568.2,324.1L568.3,320.9L571.7,317L573.9,312.4L575.5,316.5L572.8,318.8L571.3,322.7ZM438.5,411.8L437.2,408.5L435.8,405.3L434.3,402.1L432.9,398.9L431.9,396.6L430.2,395.9L429.2,393.5L428.2,391L427.2,388.6L426.1,386.1L425.1,383.7L424.1,381.2L423.1,378.8L422,376.3L421,373.9L420,371.4L418.9,369L417.9,366.5L416.9,364L415.8,361.6L414.8,359.1L413.8,356.6L412.7,354.2L416,353L420.1,351.6L424,350.2L428,348.8L432.1,347.4L436.1,346L440.1,344.5L444.1,343.1L448.1,341.7L452.2,340.3L456.2,338.9L460.1,337.4L464.2,336L468.2,334.6L472.2,333.1L476.3,331.7L480.2,330.3L482.8,329.4L483.8,326.1L484.6,323.3L485.4,320.6L486.4,317.9L487.2,315.1L488,312.3L488.9,309.6L489.7,306.8L490.6,304L491.5,301.2L492.3,298.5L493.2,295.7L494,292.9L494.9,290.2L495.8,287.4L496.6,284.6L497.5,281.8L498.2,279.3L496.8,276.8L494.8,273.5L492.7,270L490.7,266.8L489.3,264.4L487.6,261.5L487.8,257.8L487.8,256L488,253.2L489.6,249.2L491.5,244.2L492.9,240.9L494.2,238L495.1,235.6L495.7,233.2L495.4,231.5L494.8,230.9L494.2,230.1L496,228.8L499.6,228L501.5,228.2L504.1,227.5L506.3,227L506.5,226.2L505.9,224.9L504.9,223.1L501.9,222.9L501,222.4L502.1,219.6L502,218.8L501.7,217.8L501.2,216L501.4,213.8L502,212.3L502.1,211.1L501.7,208.5L501.8,206.3L502.5,205.2L503.6,204.2L504.7,203.7L505.8,203.7L506.6,204.1L507,205.3L506.8,206.1L506.1,206.2L506,206.6L506.8,208.1L508.1,209.6L509.1,209.4L510.2,208.2L511.4,207.2L512.8,206.3L513.9,204.7L514.9,203.6L515.7,203.4L518.1,210.2L521.6,216.6L524.7,220L527.9,224.7L532.8,229.1L535.1,230.6L544.2,233.6L549.2,234.7L556.1,235.8L560.9,238.2L562.5,238.3L565,237.6L566.8,237.7L571.3,240.9L572.7,244L574.6,245.6L576.3,248.1L577.4,250.7L581.2,254.8L583.9,259.3L586.7,262.6L589.2,264.7L592.9,265.5L595.9,266.5L596.2,268.7L595.9,271.6L595.3,273.8L592.5,278L591.8,280.6L588.7,284.8L585.3,291.9L583.8,293.5L578.2,297.2L574.2,301.6L569.4,309.2L565.8,316.8L564.4,319.2L561.4,319.7L559.5,319.5L558.2,318.8L558.7,316.7L559.1,314.4L557.3,314.7L555.7,315.1L552.1,320.8L550.1,323.3L549.7,326.4L548.6,330.5L547.3,334.2L546.6,337.3L546.6,339.1L547.7,343.4L547.8,347.8L548.4,350.5L548.9,353.7L547.2,354.7L545.7,355.1L540,355.5L534.1,356.5L529,358.4L525.9,360.2L521.9,364.3L519.5,374.6L515.5,379L512.9,379.9L506.5,380.3L497.6,381.5L494.4,382.6L489.2,388.9L488.8,390.9L489.8,392.3L490.1,393.9L489.7,395.4L487.3,399.3L484.8,402.2L478,404.1L475.4,403L473.2,402.4L468.7,402.4L461.5,403.1L458.9,405.2L454.7,406.7L450.8,409L443.5,409.9ZM513.6,186.1L513.1,186.7L512.4,186.8L510.9,186.3L510,185.1L510.2,183.7L510.2,181L510.7,178.5L510.5,175.8L509.3,175.3L508.5,175.4L510.5,171.7L511.2,171.1L511.9,171.4L513.8,170.9L514.7,168.9L515.4,167.8L516.3,167.9L516.6,168.5L516.4,171.7L516.4,174.2L515.4,182.1L514.3,183.5L513.8,184.6ZM513.2,196.9L512.3,197.5L511.5,197.4L511.7,196.1L512.1,195.1L513.1,195.2L513.3,195.7Z"/><path d="M326.3,81.4L324.9,82L324.1,81.7L323.1,80.3L321.7,76.7L322.6,75.3L322.5,74.8L322.6,74.3L323.1,74.1L323.6,72.4L324.2,71.8L325.2,73L327.9,77.1L327.9,78.8L327.8,79.5ZM330.2,110.3L326.1,110.3L321,110.4L316.8,110.5L312.1,110.5L310.1,108L309.4,105.2L308.7,102.4L306.6,98.3L299.7,97.4L296.1,96.9L290,96.1L285.6,95.5L289.4,91.2L291.1,88.8L294.3,83.7L295.9,80.1L297.5,76L298.9,72.9L299.2,72.3L300,71.2L301.7,70.1L304.2,69.1L308.5,68.7L311.5,68.6L312.2,68.7L314.1,69.2L319.4,71.7L319.2,72.7L320,75.7L321.6,78.9L323.1,81.5L323.2,82.8L322,82.6L321,82.1L319.1,81.6L315.6,85.1L313.4,86.9L313.4,87.6L316.3,88.3L318.4,88.3L319.8,87.8L321,88.6L321.9,90.7L322.2,92.5L324.2,98.6L325.8,100.7L327.8,104.4L328.5,106.3L328.9,107.9Z"/><path d="M380.7,180.1L380,182.1L379.2,181.4L377.4,177.9L377.9,175.6L377.1,172.1L377.5,171.1L379.7,170.6L380.2,170.8L379.5,171.9L380.8,173.8L381,177Z"/><path d="M39.7,0L41.1,2.1L44.8,3.1L46.3,4.2L48.4,6.1L50.9,6.8L58.8,8L65.1,3.9L70.4,0.5L71.1,0L110.2,0L110.2,0L111.1,3.2L109.3,3.7L110.7,8.3L113,7.6L115.5,7.1L116.6,10.1L113.1,13.3L109.7,16.6L108.8,16.9L104.4,18.3L95.1,21L89,22.8L81.1,25.1L74.5,27.1L68.1,29L62.1,30.7L65.5,34.5L70.8,40.2L74.2,44L78.3,48.8L82,53.2L85.9,57.7L83.2,59.3L78.7,61.9L78.2,62.3L77.8,62.8L76,67.4L74.5,71L74,71.4L67.7,72.7L61.3,74.1L57.3,74.8L56.1,75.8L53.5,80.3L50.8,84.8L46.3,88.6L41.3,92.7L40.1,93L36.5,92.4L30.2,91.3L24.3,90.2L20.2,89.5L15.2,88.6L16,85.1L15.7,83.2L16.9,77L17.6,74.1L18,71.9L19.7,67.5L19.4,66L19.8,60.9L19.7,59.9L20.4,57.1L21.8,53L23.3,49.5L23.9,48L25.3,44.6L26.6,40.6L25.9,38.3L25.7,37.9L26.2,35.3L26.9,31.1L27.2,28.8L28,25.8L29.4,23.2L28.7,17.2L28.8,13.9L29.7,10.2L29.2,5.9L29.6,0L39.7,0Z"/><path d="M294.4,0L295.7,1.1L299.4,3.9L303.1,3.7L304.2,4.2L305.2,5.1L306.3,7.4L308.4,12.6L310.3,14.4L313.1,18.5L315.8,22.5L314.1,27.7L312.4,33.3L312.4,40.3L312.4,44.1L316,44.2L320.1,44.4L320.1,49L320.1,53.5L320.2,58.7L321.4,58.9L323.3,60L324.1,61.7L325.2,62.6L326.3,62.7L327.6,63.6L328.8,65.1L329.2,66.2L328.9,66.9L329.1,68.3L330,70.3L331,71.2L332.6,72.3L330.5,72.9L328.1,72.4L323.1,70.2L321.6,70.1L319.4,71L319.4,71.7L314.1,69.2L312.2,68.7L311.5,68.6L308.5,68.7L304.2,69.1L301.7,70.1L300,71.2L299.2,72.3L298.9,72.9L297.5,76L295.9,80.1L294.3,83.7L291.1,88.8L289.4,91.2L285.6,95.5L281.5,96.4L272,95.5L261.5,94.6L251,93.6L243.2,92.9L242.5,92.7L234.9,86.5L228.8,81.5L221.2,75.3L213.4,69L205.5,62.6L199.8,57.9L192.9,51.8L186.5,46.3L181.5,42L175.1,38.1L170.1,35.2L162.8,30.8L157,27.3L151.9,24.3L144.3,19.7L141.7,18.4L133.7,16.9L126.1,15.6L118.3,14.2L113.1,13.3L116.6,10.1L115.5,7.1L113,7.6L110.7,8.3L109.3,3.7L111.1,3.2L110.2,0L294.4,0Z"/></g>
-    <a href="studyinsaudi/" aria-label="Study in Saudi Arabia, available now">
-      <path class="sa" d="M60.8,193.1L60.2,193.1L58.5,191.3L57.6,190L56.5,189.1L52.1,187.4L51.4,186.3L52.2,185.1L52.6,186.3L53.4,186.9L57.1,188.5L61.3,191.9L62,192.2ZM179.5,410.1L181.3,410.3L180.5,409.5L180.4,409.1L181.2,408L183.7,410.3L183.6,413L183.5,413.7L182.8,413.1L182.3,412.5L182.1,411.9L181.4,411.2L178.9,411.6L177.4,410.9L175.1,408.6L174.6,406.9L175.5,406.6L176.5,405.8L177.1,404.5L176.5,403.1L177.8,403.3L178.6,404.7L178.7,407.9L178.9,408.6L178.5,409.3ZM412.7,354.2L407.2,355L401.9,355.7L395.9,356.6L388.7,357.6L383.1,358.4L374.8,359.6L367.4,360.6L360.5,361.6L353.6,362.6L347.7,363.4L344.2,364.4L340,366.5L333.7,369.8L327.2,373.1L323.9,374.8L320.4,379.3L318.6,381.5L315.3,385.5L312.9,388.6L310,392.2L308.8,395.5L306.8,400.4L305.2,401.7L302.4,403.3L299.9,404.5L295.9,404.3L293.7,401.3L291.3,398L290.1,396.7L289.1,396.6L285.2,397.1L280.4,397.6L274.8,397L268.3,396.4L262.3,395.8L259.3,395.4L255.3,393.3L254.3,392.9L253.2,392.8L248.6,392.7L243.9,392.6L239.2,393.3L234.7,393.1L230.1,393.4L228.4,394.3L226.7,394.2L225.5,394.9L224.6,395.3L223.3,394.6L221.9,394.8L219.8,394.3L218.3,392.9L217.1,391.7L215.7,391L214.2,390.6L212.9,390.6L211.2,391.3L210.2,392L207.6,394.4L207.5,395.3L208.7,396.7L208.3,397.4L206.7,398.2L206.3,400.4L206.1,401.7L205.8,404.6L206.5,406.9L207.4,407.8L207.5,408.8L207,410.8L205.6,411.4L204.6,413.3L203.9,414.2L202.8,415.2L198.4,418.5L198.2,416.6L196.8,413.7L196.7,411.6L196.1,409.6L194.9,408L192.7,406.4L192.5,404.2L190.9,402L188.8,400.2L187.5,396.9L186.7,392.6L181,386.8L174,381.5L171.8,378.5L168.2,372.4L166.5,367.6L161.8,362L161.6,359.9L160.9,357.3L159.8,354.4L159.2,352.1L154.4,342L152.9,340.4L151.5,338.1L151.2,336.4L150.8,335.4L147.5,333.7L144.3,329.5L135,322.7L130.3,322L126.7,319.6L124,316.4L121.2,311L116.1,305.1L111.9,296.6L113.3,293.6L113.2,291.4L111.9,287.8L110.4,285L109.4,282.3L110.3,278.5L110.5,274.2L111.3,271.9L111.9,269.4L111.2,264.3L109.8,261.7L109.9,259.9L108.3,259L107,257L108.3,257.1L105.9,254.3L105,252.8L104,249.1L102.9,246.3L99.1,239.9L97.2,235.9L93.1,230.9L88.7,227.1L85.9,225.4L84.5,223.9L82.2,223.8L79.7,221.5L77.9,221.5L75.7,221.1L73.1,216.8L70.9,212.8L67.2,207.6L68.1,206.2L69.2,203.9L68.7,201L68.1,199.1L66.6,195.4L61.2,186.4L59.7,185.1L57.5,183.5L56.1,179.6L55.5,176L51.8,174.3L45.5,161.6L41.8,157.1L40.4,154.1L36.2,149.1L34.2,144.2L29.9,139.6L26.2,131.7L20.6,123.7L18.1,122.3L12.3,121.8L9.8,121.2L7.5,122.9L7.4,120.7L9,117.6L11.2,111.2L11.7,105.5L15.2,88.6L20.2,89.5L24.3,90.2L30.2,91.3L36.5,92.4L40.1,93L41.3,92.7L46.3,88.6L50.8,84.8L53.5,80.3L56.1,75.8L57.3,74.8L61.3,74.1L67.7,72.7L74,71.4L74.5,71L76,67.4L77.8,62.8L78.2,62.3L78.7,61.9L83.2,59.3L85.9,57.7L82,53.2L78.3,48.8L74.2,44L70.8,40.2L65.5,34.5L62.1,30.7L68.1,29L74.5,27.1L81.1,25.1L89,22.8L95.1,21L104.4,18.3L108.8,16.9L109.7,16.6L113.1,13.3L118.3,14.2L126.1,15.6L133.7,16.9L141.7,18.4L144.3,19.7L151.9,24.3L157,27.3L162.8,30.8L170.1,35.2L175.1,38.1L181.5,42L186.5,46.3L192.9,51.8L199.8,57.9L205.5,62.6L213.4,69L221.2,75.3L228.8,81.5L234.9,86.5L242.5,92.7L243.2,92.9L251,93.6L261.5,94.6L272,95.5L281.5,96.4L285.6,95.5L290,96.1L296.1,96.9L299.7,97.4L306.6,98.3L308.7,102.4L309.4,105.2L310.1,108L312.1,110.5L316.8,110.5L321,110.4L326.1,110.3L330.2,110.3L331.5,112.8L332.1,115.3L334.5,121.1L337.9,125.7L338.7,127.4L339.3,129.9L338.7,130.9L338.4,131.9L341,134.4L345.3,136.5L346.8,137.1L348.7,138.1L347.3,139.5L349.8,142.8L352.6,146.2L355.8,147L360,152.1L366.2,155.5L370,159.8L369.7,159.9L368.5,159.4L367.2,158.9L366.8,159.4L366.8,161.2L367.2,163.3L369.1,165.2L370.9,166.5L371.6,169L370.1,174.5L369.7,174.4L368.8,174L367.8,173.9L367.3,174.2L368.4,178.1L369.5,181L371,183.4L372.1,186.9L373.1,188.3L377.2,192L378.4,195L379.5,200.7L382.1,203.8L383.5,206.3L385.3,208.4L386.5,211.2L388.2,213.4L389.1,213.9L390.4,214.1L392.1,214.1L394,213.6L396.1,213L397.8,214.1L399.5,214L399.6,215L398.5,216.4L397.1,219.9L399.1,220.4L401,220.7L402.4,221.3L403.2,221.3L403.2,222L403.2,225.3L403.7,226.6L404.6,227.7L405.9,229.4L407.1,231L408.5,232.7L409.7,234.4L411,236L412.3,237.7L413.6,239.4L414.8,241L416.1,242.7L417.4,244.4L418.7,246L420,247.7L421.3,249.4L422.6,251.1L423.8,252.7L425.1,254.4L426.2,255.7L428.1,256L428.8,256.1L430.6,256.3L433.2,256.7L436.9,257.1L441.1,257.7L445.8,258.3L450.8,259L456,259.7L461.2,260.4L466.2,261.1L470.9,261.7L475.2,262.2L478.7,262.7L481.5,263.1L483.3,263.3L483.8,263.4L485.7,263.6L486,263.6L487.6,261.5L489.3,264.4L490.7,266.8L492.7,270L494.8,273.5L496.8,276.8L498.2,279.3L497.5,281.8L496.6,284.6L495.8,287.4L494.9,290.2L494,292.9L493.2,295.7L492.3,298.5L491.5,301.2L490.6,304L489.7,306.8L488.9,309.6L488,312.3L487.2,315.1L486.4,317.9L485.4,320.6L484.6,323.3L483.8,326.1L482.8,329.4L480.2,330.3L476.3,331.7L472.2,333.1L468.2,334.6L464.2,336L460.1,337.4L456.2,338.9L452.2,340.3L448.1,341.7L444.1,343.1L440.1,344.5L436.1,346L432.1,347.4L428,348.8L424,350.2L420.1,351.6L416,353ZM53.6,184.5L53.4,184.9L52.3,183.9L52.4,181.9L53.3,180.8L53.2,182.4L53.6,183.9Z"/>
-      <text x="222" y="222" text-anchor="middle" font-size="30" fill="#232B5E">Saudi Arabia</text>
-      <text class="st" x="222" y="250" text-anchor="middle" font-size="18" fill="#3346A8">Available now</text>
-    </a>
-    <a href="#qatar" aria-label="Study in Qatar, coming soon">
-      <path class="soon" d="M396.1,213L394,213.6L392.1,214.1L390.4,214.1L389.1,213.9L388.2,213.4L386.5,211.2L385.3,208.4L386,206.8L386.3,205.8L384.7,198.3L384.2,192.6L384.3,191.4L385.3,190.1L386.9,187.1L387.6,184.2L390,177.5L392.4,175L396,173.1L399,176.8L402.6,179.6L403.2,182.8L402.2,185.3L401.2,189.4L401.8,191.3L402,192.9L403,195.6L403.9,199.1L404.1,201.6L403.6,203.8L402.3,205.7L399.9,211.5L399.1,212.1Z"/>
-      <path class="lead-line" d="M394 184V134"/>
-      <text x="394" y="104" text-anchor="middle" font-size="24" fill="#fff">Qatar</text>
-      <text class="st" x="394" y="125" text-anchor="middle" font-size="16" fill="#F2C46D">Coming soon</text>
-    </a>
-    <a href="#uae" aria-label="Study in the UAE, coming soon">
-      <path class="soon" d="M513.6,186.1L515.1,188.2L515.3,202.5L515.7,203.4L514.9,203.6L513.9,204.7L512.8,206.3L511.4,207.2L510.2,208.2L509.1,209.4L508.1,209.6L506.8,208.1L506,206.6L506.1,206.2L506.8,206.1L507,205.3L506.6,204.1L505.8,203.7L504.7,203.7L503.6,204.2L502.5,205.2L501.8,206.3L501.7,208.5L502.1,211.1L502,212.3L501.4,213.8L501.2,216L501.7,217.8L502,218.8L502.1,219.6L501,222.4L501.9,222.9L504.9,223.1L505.9,224.9L506.5,226.2L506.3,227L504.1,227.5L501.5,228.2L499.6,228L496,228.8L494.2,230.1L494.8,230.9L495.4,231.5L495.7,233.2L495.1,235.6L494.2,238L492.9,240.9L491.5,244.2L489.6,249.2L488,253.2L487.8,256L487.8,257.8L487.6,261.5L486,263.6L485.7,263.6L483.8,263.4L483.3,263.3L481.5,263.1L478.7,262.7L475.2,262.2L470.9,261.7L466.2,261.1L461.2,260.4L456,259.7L450.8,259L445.8,258.3L441.1,257.7L436.9,257.1L433.2,256.7L430.6,256.3L428.8,256.1L428.1,256L426.2,255.7L425.1,254.4L423.8,252.7L422.6,251.1L421.3,249.4L420,247.7L418.7,246L417.4,244.4L416.1,242.7L414.8,241L413.6,239.4L412.3,237.7L411,236L409.7,234.4L408.5,232.7L407.1,231L405.9,229.4L404.6,227.7L403.7,226.6L403.2,225.3L403.2,222L403.2,221.3L404,219.9L404.4,220.9L405.4,222.2L407,221.9L407.8,222.1L408.4,226.7L409.5,228.3L411.1,229L416,229.3L419,228.7L425.2,225.7L428.4,224.6L437.2,224.8L444.3,226.1L455.3,226.8L457.5,226.6L463.3,224.2L467,222.1L469.2,221.5L470.7,219.4L471.6,216.7L472.4,215L473.5,214.2L474.5,212.7L475.3,210.2L477.4,207.8L485.5,201.9L490.3,196.8L490.7,195.2L493.4,192.7L495.4,190.1L505.3,182.4L507.2,179.2L508.4,175.7L508.5,175.4L509.3,175.3L510.5,175.8L510.7,178.5L510.2,181L510.2,183.7L510,185.1L510.9,186.3L512.4,186.8L513.1,186.7ZM513.2,196.9L513.3,195.7L513.1,195.2L512.1,195.1L511.7,196.1L511.5,197.4L512.3,197.5ZM444.3,222L442.6,222.1L441.1,221.1L444.3,219.9L445.3,219.3L446.2,218.1L446.9,219.1L446.1,220.7L445.5,221.4ZM427.6,221.2L427.2,221.4L426.9,220L426.9,219.6L428,218.9L428.5,220.1ZM458.2,224L458.2,224.9L455.9,224.7L455.3,225.1L453.3,224.9L451.4,224.3L452.7,223.2L456,221.9L457.5,223.1ZM470.8,217.2L470.6,217.8L469.9,217.7L468.3,217.2L467.7,216.5L468.8,215.7L469.2,215.6L469.9,216.5Z"/>
-      <path class="lead-line" d="M500 200V158"/>
-      <text x="500" y="128" text-anchor="middle" font-size="24" fill="#fff">UAE</text>
-      <text class="st" x="500" y="149" text-anchor="middle" font-size="16" fill="#F2C46D">Coming soon</text>
-    </a>
-  </svg>
-</div></section>
-<section class="places"><div class="wrap">
-  <h2>Where do you want to study?</h2>
-  <div class="saudi" id="saudi">
-    <h3>Study in Saudi</h3>
-    <p>Search nearly 2,900 programs, follow the complete guide from documents to visa, and ask us to help with your application. Available in 11 languages.</p>
-    <a class="btn" href="studyinsaudi/">Open Study in Saudi</a>
-  </div>
-  <div class="next">
-    <div id="qatar"><h3>Study in Qatar</h3><p>Coming soon. We are preparing the programs and the application guide.</p>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20Qatar%20is%20ready." target="_blank" rel="noopener">Ask us about Qatar on WhatsApp</a></div>
-    <div id="uae"><h3>Study in UAE</h3><p>Coming soon. We are preparing the programs and the application guide.</p>
-      <a href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20please%20tell%20me%20when%20Study%20in%20UAE%20is%20ready." target="_blank" rel="noopener">Ask us about the UAE on WhatsApp</a></div>
-  </div>
-</div></section>
-<section class="about"><div class="wrap">
-  <h2>What Arabex does</h2>
-  <div>
-    <p>We guide you to suitable programs, translate your documents and help you complete your application. We charge a service fee for this help.</p>
-    <p>Arabex International is independent. Universities and governments make every admission decision, and nobody can guarantee you a seat.</p>
-  </div>
-</div></section>
+</section>
 </main>
-<footer><div class="wrap">
+<footer>
   <a href="https://arabexinternational.com/">arabexinternational.com</a>
   <a href="https://whatsapp.com/channel/0029VbAk2YU1noz0kyWKyI2Q" target="_blank" rel="noopener">WhatsApp channel</a>
   <a href="https://www.facebook.com/arabexinternational" target="_blank" rel="noopener">Facebook</a>
   <a href="https://www.instagram.com/arabexinternational" target="_blank" rel="noopener">Instagram</a>
   <a href="https://www.linkedin.com/company/arabex-international/" target="_blank" rel="noopener">LinkedIn</a>
   <p>WhatsApp: +91 79945 14263</p>
-</div></footer>
+</footer>
+<script>
+(()=>{
+const DOTS={"sa":[0.42,40,98,1,41,96,2,41,106,2,42,96,13,43,94,15,44,94,17,45,93,22,46,93,26,47,91,30,48,90,33,49,88,35,50,88,35,51,87,36,52,87,36,53,86,36,54,86,35,55,85,30,56,85,29,57,83,30,58,82,30,59,80,30,60,81,28,61,78,30,62,79,29,63,77,30,64,77,29,65,76,28,66,75,28,67,73,29,68,73,27,69,73,26,70,76,17,71,76,15,72,78,11,73,77,10,74,77,9,75,75,9,76,79,3],"qa":[0.13,189,357,1,190,356,4,191,355,5,192,355,5,193,354,6,194,354,5,195,353,5,196,353,5,197,353,4,198,353,5,199,353,4,200,353,3],"ae":[0.2,114,248,7,115,242,12,116,241,14,117,239,15,118,239,16,119,237,17,120,236,1,120,239,15,121,235,1,121,245,1,121,247,8,122,249,6,123,248,6,124,249,5,125,249,6,126,251,5,127,250,5,128,252,3,129,252,1,130,252,1],"rest":[0.75,-1,55,1,0,55,3,1,55,3,2,55,5,3,55,6,4,55,8,5,56,7,6,58,6,7,60,4,8,61,4,9,62,3,10,63,3,11,64,2,12,31,2,12,65,2,13,31,2,13,35,4,13,64,3,14,31,11,14,44,1,14,65,2,15,30,12,15,43,3,15,55,1,15,64,3,16,30,12,16,44,3,16,55,2,17,28,19,17,57,1,18,29,19,18,57,4,19,29,18,19,56,7,20,-16,1,20,30,17,20,56,9,21,-17,10,21,31,16,21,55,12,22,-21,1,22,-18,11,22,31,17,22,55,13,23,-21,14,23,31,17,23,55,15,24,-20,13,24,31,18,24,61,11,25,-20,13,25,30,17,25,63,9,26,-20,13,26,5,3,26,31,16,26,68,5,27,-20,12,27,3,5,27,28,19,27,69,3,28,-20,13,28,2,8,28,27,20,28,69,5,29,-21,13,29,0,11,29,24,22,29,69,5,30,-20,13,30,-1,14,30,23,22,30,69,5,31,-20,12,31,-3,17,31,16,3,31,20,24,31,68,4,32,-19,12,32,-4,48,32,68,2,33,-18,10,33,-5,47,34,-17,59,35,-17,58,36,-15,56,37,-15,55,38,-13,52,38,40,1,39,-12,52,39,41,1,39,52,4,40,-11,55,40,51,5,41,-11,32,41,23,16,41,40,3,41,49,6,42,-11,29,42,23,8,42,35,1,42,40,3,42,47,8,43,-10,27,43,23,3,43,39,15,44,-9,23,44,41,11,45,-8,19,45,39,12,46,-7,19,46,40,10,47,-7,2,47,-2,14,47,39,11,48,1,11,48,40,10,49,3,2,49,6,6,49,40,1,49,42,6]};
+const R=Math.PI/180,cv=document.getElementById('globe'),g=cv.getContext('2d'),items=[...document.querySelectorAll('.dock li')];
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const vec=(lo,la)=>[Math.cos(la*R)*Math.sin(lo*R),Math.sin(la*R),Math.cos(la*R)*Math.cos(lo*R)];
+const pts={};
+for(const k in DOTS){const a=DOTS[k],s=a[0],o=pts[k]=[];for(let i=1;i<a.length;i+=3){const la=a[i]*s,q=s/Math.cos(la*R);for(let j=0;j<a[i+2];j++)o.push(vec((a[i+1]+j+(a[i]&1)/2)*q,la));}o.size=s*R*.36;}
+// lon, lat, camera distance; beacon stands on the capital
+const V={sa:{c:[45.5,23.2,.62],b:[46.7,24.7],n:'Saudi Arabia'},qa:{c:[51.5,25.05,.115],b:[51.5,25.3],n:'Qatar'},ae:{c:[54.3,24.1,.2],b:[54.4,24.4],n:'UAE'}};
+for(const k in V)V[k].bv=vec(...V[k].b);
+const FROM=[[76,10],[106.8,-6.2],[3.4,6.5],[29,41],[69,34.5],[36.8,-1.3],[90.4,23.8],[2.3,48.8]].map(p=>vec(...p));
+let W=0,H=0,cx=0,cy=0,F=0,cur='sa',cam=[30,12,1.9],from=cam,to=V.sa.c,t0=0,px=0,py=0,vis=true,hits=[],fly=1;
+const TILT=52*R,st=Math.sin(TILT),ct=Math.cos(TILT);
+let L,sl,cl,box=[0,0,0,0];const under=(x,y)=>x>box[0]&&x<box[2]&&y>box[1]&&y<box[3];
+const look=()=>{L=(cam[0]+px)*R;sl=Math.sin((cam[1]+py)*R);cl=Math.cos((cam[1]+py)*R);};
+const rot=v=>{const s=Math.sin(L),c=Math.cos(L),x=v[0]*c-v[2]*s,m=v[2]*c+v[0]*s;return[x,v[1]*cl-m*sl,v[1]*sl+m*cl];};
+const pr=p=>{const z=p[2]-1,d=cam[2]+p[1]*st-z*ct;if(d<.02)return null;const s=F/d;return[cx+p[0]*s,cy-(p[1]*ct+z*st)*s,s];};
+function size(){const r=cv.getBoundingClientRect(),tb=[...document.querySelectorAll('.title h1 span,.title p')].map(e=>{const q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect();}),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+ const wide=W>=860;box=[Math.min(...tb.map(q=>q.left))-r.left-24,tb[0].top-r.top-8,Math.max(...tb.map(q=>q.right))-r.left+24,tb[2].bottom-r.top+20];V.qa.c[2]=wide?.19:.115;V.ae.c[2]=wide?.26:.2;cx=wide?W*.62:W*.5;
+ const top=document.querySelector('.title').getBoundingClientRect().bottom-r.top,bot=document.querySelector('.dock ul').getBoundingClientRect().top-r.top;
+ cy=wide?H*.56:(top+bot)/2+22;F=wide?Math.min(W*.62,H*.95):W*.78;}
+function star(x,y,r,a){g.beginPath();for(let i=0;i<16;i++){const q=i&1?r*.765:r,e=a+i*Math.PI/8;g.lineTo(x+Math.cos(e)*q,y+Math.sin(e)*q*.62);}g.closePath();}
+function draw(now){
+ look();g.clearRect(0,0,W,H);
+ const C=[0,-cam[2]*st,1+cam[2]*ct],n=Math.hypot(C[1],C[2]),ca=1/n,sa=Math.sqrt(1-ca*ca),u=[C[1]/n,C[2]/n];
+ g.beginPath();let topY=1e9,go=false;
+ for(let i=0;i<=120;i++){const e=i/120*2*Math.PI,x=Math.cos(e)*sa,w=Math.sin(e)*sa,p=pr([x,u[0]*ca+u[1]*w,u[1]*ca-u[0]*w]);if(!p)continue;go?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);go=true;topY=Math.min(topY,p[1]);}
+ g.closePath();
+ const gr=g.createLinearGradient(0,topY,0,H);gr.addColorStop(0,'#8E2C86');gr.addColorStop(.16,'#54207F');gr.addColorStop(.55,'#2A1460');gr.addColorStop(1,'#1B0F45');
+ g.strokeStyle='rgba(255,205,150,.05)';for(const w of [84,72,61,51,42,34,27,21,15,10]){g.lineWidth=w;g.stroke();}g.fillStyle=gr;g.fill();
+ g.strokeStyle='rgba(255,226,190,.9)';g.lineWidth=1.5;g.stroke();
+ const seen=p=>p[1]*C[1]+p[2]*C[2]>1.0005;
+ const col={rest:'rgba(206,180,255,.42)',sa:'#FFD3A6',qa:'#FFD3A6',ae:'#FFD3A6'};
+ for(const k of ['rest','sa','ae','qa']){const on=k===cur;g.fillStyle=on?'#fff':col[k];g.globalAlpha=k==='rest'||on?1:.62;g.beginPath();
+  for(const v of pts[k]){const p=rot(v);if(!seen(p))continue;const q=pr(p);if(!q||q[0]<-9||q[0]>W+9||q[1]>H+9||under(q[0],q[1]))continue;const far=Math.hypot(Math.max(box[0]-q[0],0,q[0]-box[2]),Math.max(box[1]-q[1],0,q[1]-box[3])),r=Math.max(.7,Math.min(pts[k].size*q[2],7))*Math.min(1,.25+far/(W>=860?130:30));g.moveTo(q[0]+r,q[1]);g.ellipse(q[0],q[1],r,r*.72,0,0,7);}
+  g.fill();}
+ g.globalAlpha=1;
+ // journeys: light travelling to the chosen country
+ const T=V[cur].bv;g.lineCap='round';
+ FROM.forEach((A,i)=>{const dot=A[0]*T[0]+A[1]*T[1]+A[2]*T[2],om=Math.acos(dot),so=Math.sin(om),N=44;let prev=null;const head=still.matches?2:((now/3600+i*.37)%1.5);
+  for(let j=0;j<=N;j++){const e=j/N,a=Math.sin((1-e)*om)/so,b=Math.sin(e*om)/so,h=1+Math.sin(e*Math.PI)*om*.16,p=rot([(A[0]*a+T[0]*b)*h,(A[1]*a+T[1]*b)*h,(A[2]*a+T[2]*b)*h]);
+   const q=p[1]*C[1]+p[2]*C[2]>.97?pr(p):null;
+   if(q&&prev){const k=head-e,al=(still.matches?.35:.13+(k>0&&k<.28?(1-k/.28)*.87:0))*fly;g.strokeStyle='rgba(255,214,160,'+al.toFixed(3)+')';g.lineWidth=k>0&&k<.28?2.2:1;g.beginPath();g.moveTo(prev[0],prev[1]);g.lineTo(q[0],q[1]);g.stroke();}prev=q;}});
+ // beacons
+ hits=[];const wide=W>=860;
+ for(const k in V){const p=rot(V[k].bv);if(!seen(p))continue;const a=pr(p);if(!a||under(a[0],a[1]))continue;const on=k===cur,hh=cam[2]*(on?.3:.13)*(on?fly:1),b=pr(p.map(x=>x*(1+hh)));if(!b)continue;
+  const l=g.createLinearGradient(a[0],a[1],b[0],b[1]);l.addColorStop(0,on?'#FF5C93':'#FFB366');l.addColorStop(1,'rgba(255,255,255,'+(on?.95:.5)+')');
+  g.strokeStyle=l;g.lineWidth=on?3.5:1.5;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();
+  const rr=on?(k==='sa'?(wide?26:18):(wide?17:12)):7;g.lineWidth=on?2:1.2;g.strokeStyle=on?'#FF5C93':'#FFB366';star(a[0],a[1],rr,still.matches?0:now/6000);g.stroke();if(on){star(a[0],a[1],rr*.5,still.matches?0:-now/6000);g.fillStyle='#FF5C93';g.fill();}
+  hits.push([k,(a[0]+b[0])/2,(a[1]+b[1])/2]);
+  if(on||!under(b[0]-50,b[1]-12)&&cam[2]<.45&&Math.abs(a[0]-cx)<W*.45){g.font=(on?'700 '+(wide?22:17):'500 13')+'px Alexandria,system-ui,sans-serif';g.textAlign='center';g.lineJoin='round';g.lineWidth=5;g.strokeStyle='rgba(43,18,96,.75)';const y=b[1]-9;g.strokeText(V[k].n,b[0],y);g.fillStyle='#fff';g.fillText(V[k].n,b[0],y);}}
+}
+let raf=0,last=0;
+function tick(now){raf=0;if(!vis)return;const k=still.matches?1:Math.min(1,(now-t0)/1700),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+ const hop=Math.sin(Math.PI*e)*(from[2]<1?.22:0);cam=[from[0]+(to[0]-from[0])*e,from[1]+(to[1]-from[1])*e,Math.exp(Math.log(from[2])+(Math.log(to[2])-Math.log(from[2]))*e)+hop];fly=Math.max(0,(k-.5)*2);
+ if(k<1||now-last>30){draw(now);last=now;}
+ if(!still.matches||k<1)raf=requestAnimationFrame(tick);}
+const run=()=>{if(!raf&&vis)raf=requestAnimationFrame(tick);};
+function pick(k){items.forEach(li=>{const on=li.dataset.k===k;li.classList.toggle('on',on);li.querySelector('.pick').setAttribute('aria-expanded',on);});
+ if(k!==cur){from=cam.slice();cur=k;to=V[k].c;t0=performance.now();}run();}
+items.forEach(li=>li.querySelector('.pick').addEventListener('click',()=>pick(li.dataset.k)));
+cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,m=60;for(const h of hits){const d=Math.hypot(h[1]-x,h[2]-y);if(d<m){m=d;b=h[0];}}if(b)pick(b);});
+if(matchMedia('(pointer:fine)').matches&&!still.matches)addEventListener('pointermove',e=>{px=(e.clientX/innerWidth-.5)*5*cam[2];py=(.5-e.clientY/innerHeight)*3*cam[2];});
+let lw=0;const fit=()=>{size();draw(performance.now());run();};
+addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;fit();}});
+new IntersectionObserver(a=>{vis=a[0].isIntersecting;run();}).observe(cv);
+lw=innerWidth;size();t0=performance.now()+250;if(still.matches)t0=0;const s0=tick;run();
+(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+})();
+</script>
 </body>
 </html>
