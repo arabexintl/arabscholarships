@@ -103,7 +103,9 @@ form .btn{margin:22px 0 12px}
 
 footer{background:var(--deep);color:#fff;padding:44px var(--gut)}
 footer p{max-width:80ch}
+footer .credit{margin-top:16px;font-size:.92rem}
 footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 28px;margin-top:16px}
+footer .credit a{gap:.3em}
 footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
 
 @media(max-width:820px){
