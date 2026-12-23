@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application assistance | Study in Qatar</title>
+<meta name="description" content="Ask Arabex International for help with an application to study in Qatar. The form opens in WhatsApp for you to send.">
+<meta name="theme-color" content="#8A1538">
+<link rel="canonical" href="https://arabexinternational.com/arabscholarships/studyinqatar/assistance.html">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arabex International">
+<meta property="og:title" content="Application assistance | Study in Qatar">
+<meta property="og:description" content="Ask Arabex International for help with an application to study in Qatar. The form opens in WhatsApp for you to send.">
+<meta property="og:url" content="https://arabexinternational.com/arabscholarships/studyinqatar/assistance.html">
+<meta property="og:image" content="https://arabexinternational.com/arabscholarships/studyinqatar/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Study in Qatar, by Arabex International">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../arabex-logo.png" width="480" height="173" alt="Arabex International: all countries"></a>
+  <a class="home" href="./">Study in Qatar</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Study in Qatar">
+    <a href="./">Home</a>
+    <a href="scholarships.html">Scholarships</a>
+    <a href="universities.html">Universities</a>
+    <a href="programs.html">Programs</a>
+    <a href="how-to-apply.html">How to apply</a>
+    <a href="faq.html">FAQ</a>
+    <a class="help" href="assistance.html" aria-current="page">Application assistance</a>
+  </nav>
+</header>
+<main id="content">
+<div class="page"><div><h1>Application assistance</h1><p>Tell us what you are applying for. The form turns your answers into a WhatsApp message to Arabex, and you press send.</p></div></div>
+<section class="wrap">
+<noscript><p class="warn">This form needs JavaScript. You can write to us on WhatsApp instead: +91 79945 14263.</p></noscript>
+<form class="form" id="assist" novalidate>
+<fieldset><legend>What do you need help with?</legend>
+<label class="choice" data-opp="ri"><input type="radio" name="opportunity" value="ri"><span><strong>Religious Institute, Doha</strong><span>School, grades 7 to 11, deadline 31 December 2026. <span data-status></span></span></span></label>
+<label class="choice" data-opp="di"><input type="radio" name="opportunity" value="di"><span><strong>Doha Institute for Graduate Studies</strong><span>Master's and PhD, deadline 15 January 2027. <span data-status></span></span></span></label>
+<label class="choice" data-opp="qu"><input type="radio" name="opportunity" value="qu"><span><strong>Qatar University graduate scholarships</strong><span>Master's and PhD, deadline 28 February 2027. <span data-status></span></span></span></label>
+<label class="choice"><input type="radio" name="opportunity" value="any"><span><strong>I am not sure yet</strong><span>Master's or PhD in Qatar</span></span></label>
+<p class="err" id="opportunity-err" role="alert"></p>
+</fieldset>
+<fieldset id="school" hidden disabled><legend>Parent or guardian</legend>
+<p class="warn">Students at this level are minors, so a parent or guardian must fill in this form.</p>
+<div class="grid">
+<div class="field"><label for="guardian">Your full name</label><input type="text" autocomplete="name" id="guardian" name="guardian" aria-describedby="guardian-err" required data-error="Enter your full name."><p class="err" id="guardian-err"></p></div>
+<div class="field"><label for="relation">You are the student’s</label><select id="relation" name="relation" aria-describedby="relation-err" required data-error="Choose your relationship to the student."><option value="">Choose one</option><option>Father</option><option>Mother</option><option>Legal guardian</option></select><p class="err" id="relation-err"></p></div>
+<div class="field wide"><label class="tick"><input type="checkbox" id="is-guardian" data-error="Only a parent or guardian can send this form." aria-describedby="is-guardian-err"><span>I am the student’s parent or legal guardian</span></label><p class="err" id="is-guardian-err"></p></div>
+</div>
+<h2>The student</h2>
+<div class="grid">
+<div class="field"><label for="student">Student’s full name</label><input type="text" autocomplete="off" id="student" name="student" aria-describedby="student-err" required data-error="Enter the student’s name."><small>Boys only, as in his passport</small><p class="err" id="student-err"></p></div>
+<div class="field"><label for="s-nationality">Nationality</label><input type="text" autocomplete="off" id="s-nationality" name="s-nationality" aria-describedby="s-nationality-err" required data-error="Enter his nationality."><p class="err" id="s-nationality-err"></p></div>
+<div class="field"><label for="s-country">Country he lives in</label><input type="text" autocomplete="off" id="s-country" name="s-country" aria-describedby="s-country-err" required data-error="Enter the country he lives in."><p class="err" id="s-country-err"></p></div>
+<div class="field"><label for="grade">Grade applying for</label><select id="grade" name="grade" aria-describedby="grade-err" required data-error="Choose a grade."><option value="">Choose one</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select><p class="err" id="grade-err"></p></div>
+<div class="field"><label for="age">His age in September 2027</label><input type="number" inputmode="numeric" min="5" max="25" id="age" name="age" aria-describedby="age-err" required data-error="Enter his age."><p class="err" id="age-err"></p></div>
+<div class="field"><label for="mark">Last school certificate, %</label><input type="number" inputmode="decimal" min="0" max="100" step="any" id="mark" name="mark" aria-describedby="mark-err" required data-error="Enter the percentage."><p class="err" id="mark-err"></p></div>
+<div class="field"><label for="resident">Is he or his father resident in Qatar?</label><select id="resident" name="resident" aria-describedby="resident-err" required data-error="Choose yes or no."><option value="">Choose one</option><option>No</option><option>Yes</option></select><p class="err" id="resident-err"></p></div>
+<div class="field"><label for="arabic">Does he speak, read and write Arabic well?</label><select id="arabic" name="arabic" aria-describedby="arabic-err" required data-error="Choose yes or no."><option value="">Choose one</option><option>Yes</option><option>No</option></select><p class="err" id="arabic-err"></p></div>
+</div>
+<p class="warn" id="eligibility" role="status" hidden></p>
+</fieldset>
+<fieldset id="graduate" hidden disabled><legend>About you</legend>
+<div class="grid">
+<div class="field"><label for="name">Full name</label><input type="text" autocomplete="name" id="name" name="name" aria-describedby="name-err" required data-error="Enter your full name."><p class="err" id="name-err"></p></div>
+<div class="field"><label for="nationality">Nationality</label><input type="text" autocomplete="off" id="nationality" name="nationality" aria-describedby="nationality-err" required data-error="Enter your nationality."><p class="err" id="nationality-err"></p></div>
+<div class="field"><label for="country">Country you live in</label><input type="text" autocomplete="country-name" id="country" name="country" aria-describedby="country-err" required data-error="Enter the country you live in."><p class="err" id="country-err"></p></div>
+<div class="field"><label for="level">Level</label><select id="level" name="level" aria-describedby="level-err" required data-error="Choose a level."><option value="">Choose one</option><option>Master's</option><option>PhD</option></select><p class="err" id="level-err"></p></div>
+<div class="field" id="program-field"><label for="program">Program</label><select id="program" name="program" aria-describedby="program-err" required data-error="Choose a program."><option value="">Choose a level first</option></select><p class="err" id="program-err"></p></div>
+<div class="field" id="subject-field"><label for="subject">Subject you want to study</label><input type="text" autocomplete="off" id="subject" name="subject" aria-describedby="subject-err" required data-error="Enter a subject."><p class="err" id="subject-err"></p></div>
+<div class="field"><label for="degree">Highest qualification</label><input type="text" autocomplete="off" id="degree" name="degree" aria-describedby="degree-err" required data-error="Enter your highest qualification."><small>For example, BSc Chemistry, 2025</small><p class="err" id="degree-err"></p></div>
+<div class="field"><label for="english">Proof of English</label><select id="english" name="english" aria-describedby="english-err" required data-error="Choose one."><option value="">Choose one</option><option>IELTS</option><option>TOEFL</option><option>Duolingo English Test</option><option>My degree was taught in English</option><option>Nothing yet</option></select><p class="err" id="english-err"></p></div>
+<div class="field"><label for="score">Test score (optional)</label><input type="text" autocomplete="off" id="score" name="score"></div>
+</div>
+</fieldset>
+<fieldset id="contact" hidden disabled><legend>How we reach you</legend>
+<div class="grid">
+<div class="field"><label for="phone" id="phone-label">Your WhatsApp number</label><input type="tel" autocomplete="tel" id="phone" name="phone" aria-describedby="phone-err" required data-error="Enter a WhatsApp number."><small>With the country code, for example +91</small><p class="err" id="phone-err"></p></div>
+<div class="field wide"><label for="message">Anything else (optional)</label><textarea id="message" name="message"></textarea><small>Please do not type passport numbers here.</small></div>
+</div>
+<p><button class="btn" type="submit">Continue in WhatsApp</button></p>
+<p class="note">This site does not store your answers. They reach Arabex only when you press send in WhatsApp.</p>
+</fieldset>
+<div class="sent" id="sent" tabindex="-1" role="status" hidden><h2>Press send in WhatsApp</h2><p>Your message is ready. If WhatsApp did not open, use the button below.</p><pre id="preview"></pre><a class="btn" id="open-wa" href="https://wa.me/917994514263" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</form>
+</section>
+</main>
+<footer>
+  <div class="foot">
+    <p><strong>Disclaimer.</strong> Details are compiled from official sources and can change without notice. Confirm every date, fee and requirement with the institution before you apply. Arabex International is an independent consultancy. We assist with applications, translation and guidance. We do not decide admissions or grant scholarships.</p>
+    <ul>
+      <li><a href="https://wa.me/917994514263" target="_blank" rel="noopener">WhatsApp: +91 79945 14263</a></li>
+      <li><a href="https://chat.whatsapp.com/DIKPQKAumpy1ZoljZc5X8Z" target="_blank" rel="noopener">WhatsApp updates group</a></li>
+      <li><a href="../">All countries</a></li>
+      <li><a href="https://arabexinternational.com/">arabexinternational.com</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script src="assistance.js"></script>
+</body>
+</html>
