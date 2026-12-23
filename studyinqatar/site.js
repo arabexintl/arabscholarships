@@ -1,7 +1,8 @@
 // Application windows. "closes" is the last day to apply, counted in Qatar time (UTC+3).
+// "expected" marks a date the institution has not confirmed, so no countdown is shown.
 // Update these dates, and the matching text in the pages, for each new intake.
 const OPPORTUNITIES = {
-  ri: { name: 'Religious Institute, Doha', closes: '2026-12-31' },
+  ri: { name: 'Religious Institute, Doha', closes: '2026-12-31', expected: true },
   di: { name: 'Doha Institute for Graduate Studies', closes: '2027-01-15' },
   qu: { name: 'Qatar University graduate scholarships', closes: '2027-02-28' },
 };
@@ -17,6 +18,9 @@ const isClosed = key => daysLeft(key) < 0;
 
 function statusText(key) {
   const n = daysLeft(key);
+  if (OPPORTUNITIES[key].expected) {
+    return n < 0 ? 'Expected closing date has passed' : 'Open, closing date not confirmed';
+  }
   if (n < 0) return 'Applications closed';
   if (n === 0) return 'Closes today';
   return n === 1 ? 'Open, 1 day left' : `Open, ${n} days left`;
