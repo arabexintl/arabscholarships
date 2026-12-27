@@ -4,6 +4,7 @@
 const OPPORTUNITIES = {
   ri: { name: 'Religious Institute, Doha', closes: '2026-12-31', expected: true },
   di: { name: 'Doha Institute for Graduate Studies', closes: '2027-01-15' },
+  hb: { name: 'Hamad Bin Khalifa University (HBKU)', closes: '2027-02-01' },
   qu: { name: 'Qatar University graduate scholarships', closes: '2027-02-28' },
 };
 const DAY = 864e5;
