@@ -20,11 +20,11 @@ const isClosed = key => daysLeft(key) < 0;
 function statusText(key) {
   const n = daysLeft(key);
   if (OPPORTUNITIES[key].expected) {
-    return n < 0 ? 'Expected closing date has passed' : 'Open, closing date not confirmed';
+    return tr(n < 0 ? 'Expected closing date has passed' : 'Open, closing date not confirmed');
   }
-  if (n < 0) return 'Applications closed';
-  if (n === 0) return 'Closes today';
-  return n === 1 ? 'Open, 1 day left' : `Open, ${n} days left`;
+  if (n < 0) return tr('Applications closed');
+  if (n === 0) return tr('Closes today');
+  return n === 1 ? tr('Open, 1 day left') : tr('Open, {n} days left', { n });
 }
 
 function refreshStatus() {
@@ -52,6 +52,7 @@ function refreshStatus() {
 }
 refreshStatus();
 setInterval(refreshStatus, 60000);
+document.addEventListener('langchange', refreshStatus);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshStatus(); });
 
 // Phone menu
@@ -69,16 +70,20 @@ document.addEventListener('keydown', e => {
 // Program filter
 const filters = document.querySelector('.filters');
 if (filters) {
-  filters.addEventListener('click', e => {
-    const button = e.target.closest('button');
-    if (!button) return;
-    filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === button));
-    const level = button.dataset.level;
+  const showPrograms = () => {
+    const level = filters.querySelector('[aria-pressed=true]').dataset.level;
     let shown = 0;
     document.querySelectorAll('.progs li').forEach(li => {
       li.hidden = level !== 'all' && li.dataset.level !== level;
       if (!li.hidden) shown++;
     });
-    document.getElementById('count').textContent = `Showing ${shown} programs`;
+    document.getElementById('count').textContent = tr('Showing {n} programs', { n: shown });
+  };
+  filters.addEventListener('click', e => {
+    const button = e.target.closest('button');
+    if (!button) return;
+    filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === button));
+    showPrograms();
   });
+  document.addEventListener('langchange', showPrograms);
 }

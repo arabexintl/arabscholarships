@@ -15,8 +15,8 @@ const school = $('school'), graduate = $('graduate'), contact = $('contact');
 function fillPrograms() {
   const list = PROGRAMS[$('level').value] || [];
   $('program').replaceChildren(
-    new Option(list.length ? 'Choose a program' : 'Choose a level first', ''),
-    ...list.map(p => new Option(p, p)));
+    new Option(tr(list.length ? 'Choose a program' : 'Choose a level first'), ''),
+    ...list.map(p => new Option(tr(p), p)));
 }
 
 // A disabled fieldset is skipped by validation and by the message.
@@ -30,20 +30,19 @@ function showFields() {
   const qu = opp === 'qu';
   $('program-field').hidden = $('program').disabled = !qu;
   $('subject-field').hidden = $('subject').disabled = qu;
-  $('phone-label').textContent = opp === 'ri' ? "Parent or guardian's WhatsApp number" : 'Your WhatsApp number';
-  $('sent').hidden = true;
+  $('phone-label').textContent = tr(opp === 'ri' ? "Parent or guardian's WhatsApp number" : 'Your WhatsApp number');
 }
 
 function checkEligibility() {
   const notes = [];
   const range = GRADE_AGES[$('grade').value], age = Number($('age').value), mark = $('mark').value;
   if (range && age && (age < range[0] || age > range[1])) {
-    notes.push(`Grade ${$('grade').value} is for ages ${range[0]} to ${range[1]}, counted in September 2027.`);
+    notes.push(tr('Grade {grade} is for ages {from} to {to}, counted in September 2027.', { grade: $('grade').value, from: range[0], to: range[1] }));
   }
-  if (mark !== '' && Number(mark) < 80) notes.push('The Institute asks for at least 80% in the last school certificate.');
-  if ($('resident').value === 'Yes') notes.push('The student and his father must not be resident in Qatar.');
+  if (mark !== '' && Number(mark) < 80) notes.push(tr('The Institute asks for at least 80% in the last school certificate.'));
+  if ($('resident').value === 'Yes') notes.push(tr('The student and his father must not be resident in Qatar.'));
   $('eligibility').hidden = !notes.length;
-  $('eligibility').textContent = notes.length ? notes.join(' ') + ' You can still send the form and ask us.' : '';
+  $('eligibility').textContent = notes.length ? notes.join(' ') + ' ' + tr('You can still send the form and ask us.') : '';
 }
 
 function errorFor(input) {
@@ -55,12 +54,12 @@ function errorFor(input) {
     const digits = value.replace(/\D/g, '');
     if (digits.length < 8 || digits.length > 15) return 'Enter the full number with the country code.';
   }
-  if (input.type === 'number' && !input.checkValidity()) return `Enter a number from ${input.min} to ${input.max}.`;
+  if (input.type === 'number' && !input.checkValidity()) return tr('Enter a number from {min} to {max}.', { min: input.min, max: input.max });
   return '';
 }
 
 function setError(input, text) {
-  $(input.id + '-err').textContent = text;
+  $(input.id + '-err').textContent = tr(text);
   input.setAttribute('aria-invalid', !!text);
 }
 
@@ -89,7 +88,7 @@ function buildMessage() {
 }
 
 form.addEventListener('change', e => {
-  if (e.target.name === 'opportunity') { $('opportunity-err').textContent = ''; showFields(); }
+  if (e.target.name === 'opportunity') { $('opportunity-err').textContent = ''; showFields(); $('sent').hidden = true; }
   if (e.target.id === 'level') fillPrograms();
   if (school.contains(e.target)) checkEligibility();
 });
@@ -102,7 +101,7 @@ form.addEventListener('submit', e => {
   e.preventDefault();
   refreshStatus();
   if (!chosen()) {
-    $('opportunity-err').textContent = 'Choose what you need help with.';
+    $('opportunity-err').textContent = tr('Choose what you need help with.');
     form.querySelector('input[name=opportunity]:not(:disabled)').focus();
     return;
   }
@@ -131,3 +130,14 @@ if (PROGRAMS[wanted.get('level')]) $('level').value = wanted.get('level');
 fillPrograms();
 if (PROGRAMS[$('level').value]?.includes(wanted.get('program'))) $('program').value = wanted.get('program');
 showFields();
+
+// Rewrite what this script wrote, and keep what the visitor chose.
+document.addEventListener('langchange', () => {
+  const program = $('program').value;
+  fillPrograms();
+  $('program').value = program;
+  showFields();
+  checkEligibility();
+  form.querySelectorAll('[aria-invalid=true]').forEach(i => setError(i, errorFor(i)));
+  if ($('opportunity-err').textContent) $('opportunity-err').textContent = tr('Choose what you need help with.');
+});
