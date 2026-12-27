@@ -21,9 +21,12 @@
 <meta property="og:image:alt" content="Study in Qatar, by Arabex International">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="../shared/lang.css">
+<script src="../shared/lang.js" data-dict="ml.js"></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
+<div class="langs" role="group" aria-label="Language"><button type="button" lang="en" aria-pressed="true">English</button><button type="button" lang="ml" aria-pressed="false">മലയാളം</button></div>
 <header class="top">
   <a class="brand" href="../"><img src="../arabex-logo.png" width="480" height="173" alt="Arabex International: all countries"></a>
   <a class="home" href="./">Study in Qatar</a>
@@ -69,7 +72,7 @@
 <div class="field"><label for="resident">Is he or his father resident in Qatar?</label><select id="resident" name="resident" aria-describedby="resident-err" required data-error="Choose yes or no."><option value="">Choose one</option><option>No</option><option>Yes</option></select><p class="err" id="resident-err"></p></div>
 <div class="field"><label for="arabic">Does he speak, read and write Arabic well?</label><select id="arabic" name="arabic" aria-describedby="arabic-err" required data-error="Choose yes or no."><option value="">Choose one</option><option>Yes</option><option>No</option></select><p class="err" id="arabic-err"></p></div>
 </div>
-<p class="warn" id="eligibility" role="status" hidden></p>
+<p class="warn" id="eligibility" data-live role="status" hidden></p>
 </fieldset>
 <fieldset id="graduate" hidden disabled><legend>About you</legend>
 <div class="grid">
@@ -77,7 +80,7 @@
 <div class="field"><label for="nationality">Nationality</label><input type="text" autocomplete="off" id="nationality" name="nationality" aria-describedby="nationality-err" required data-error="Enter your nationality."><p class="err" id="nationality-err"></p></div>
 <div class="field"><label for="country">Country you live in</label><input type="text" autocomplete="country-name" id="country" name="country" aria-describedby="country-err" required data-error="Enter the country you live in."><p class="err" id="country-err"></p></div>
 <div class="field"><label for="level">Level</label><select id="level" name="level" aria-describedby="level-err" required data-error="Choose a level."><option value="">Choose one</option><option>Master's</option><option>PhD</option></select><p class="err" id="level-err"></p></div>
-<div class="field" id="program-field"><label for="program">Program</label><select id="program" name="program" aria-describedby="program-err" required data-error="Choose a program."><option value="">Choose a level first</option></select><p class="err" id="program-err"></p></div>
+<div class="field" id="program-field"><label for="program">Program</label><select id="program" data-live name="program" aria-describedby="program-err" required data-error="Choose a program."><option value="">Choose a level first</option></select><p class="err" id="program-err"></p></div>
 <div class="field" id="subject-field"><label for="subject">Subject you want to study</label><input type="text" autocomplete="off" id="subject" name="subject" aria-describedby="subject-err" required data-error="Enter a subject."><p class="err" id="subject-err"></p></div>
 <div class="field"><label for="degree">Highest qualification</label><input type="text" autocomplete="off" id="degree" name="degree" aria-describedby="degree-err" required data-error="Enter your highest qualification."><small>For example, BSc Chemistry, 2025</small><p class="err" id="degree-err"></p></div>
 <div class="field"><label for="english">Proof of English</label><select id="english" name="english" aria-describedby="english-err" required data-error="Choose one."><option value="">Choose one</option><option>IELTS</option><option>TOEFL</option><option>Duolingo English Test</option><option>My degree was taught in English</option><option>Nothing yet</option></select><p class="err" id="english-err"></p></div>
@@ -86,7 +89,7 @@
 </fieldset>
 <fieldset id="contact" hidden disabled><legend>How we reach you</legend>
 <div class="grid">
-<div class="field"><label for="phone" id="phone-label">Your WhatsApp number</label><input type="tel" autocomplete="tel" id="phone" name="phone" aria-describedby="phone-err" required data-error="Enter a WhatsApp number."><small>With the country code, for example +91</small><p class="err" id="phone-err"></p></div>
+<div class="field"><label for="phone" id="phone-label" data-live>Your WhatsApp number</label><input type="tel" autocomplete="tel" id="phone" name="phone" aria-describedby="phone-err" required data-error="Enter a WhatsApp number."><small>With the country code, for example +91</small><p class="err" id="phone-err"></p></div>
 <div class="field wide"><label for="message">Anything else (optional)</label><textarea id="message" name="message"></textarea><small>Please do not type passport numbers here.</small></div>
 </div>
 <p><button class="btn" type="submit">Continue in WhatsApp</button></p>

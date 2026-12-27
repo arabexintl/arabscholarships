@@ -10,14 +10,15 @@ function refreshStatus() {
     const closed = left <= 0;
     el.dataset.state = closed ? 'closed' : 'open';
     const days = Math.floor(left / DAY);
-    const text = closed ? 'Applications closed'
-      : days < 1 ? 'Closes within 24 hours' : `Open, ${days} ${days === 1 ? 'day' : 'days'} left`;
+    const text = closed ? tr('Applications closed')
+      : days < 1 ? tr('Closes within 24 hours') : days === 1 ? tr('Open, 1 day left') : tr('Open, {n} days left', { n: days });
     el.querySelectorAll('[data-status]').forEach(s => { if (s.textContent !== text) s.textContent = text; });
     el.querySelectorAll('[data-apply]').forEach(a => { a.hidden = closed; a.style.display = closed ? 'none' : ''; });
   });
 }
 refreshStatus();
 setInterval(refreshStatus, 60000);
+document.addEventListener('langchange', refreshStatus);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshStatus(); });
 
 // The form builds a WhatsApp message. This site stores nothing: the visitor presses send in WhatsApp.
@@ -37,10 +38,12 @@ function errorFor(input) {
   return '';
 }
 function setError(input, text) {
-  $(input.id + '-err').textContent = text;
+  $(input.id + '-err').textContent = tr(text);
   input.setAttribute('aria-invalid', !!text);
 }
 
+document.addEventListener('langchange', () =>
+  form.querySelectorAll('[aria-invalid=true]').forEach(i => setError(i, errorFor(i))));
 form.addEventListener('input', e => {
   $('sent').hidden = true;
   if (e.target.getAttribute('aria-invalid') === 'true') setError(e.target, errorFor(e.target));

@@ -1,0 +1,23 @@
+/* Language switch, and Malayalam letters for each typeface the pages use */
+@font-face{font-family:Alexandria;src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
+@font-face{font-family:"Public Sans";src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
+@font-face{font-family:Changa;src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
+@font-face{font-family:"Albert Sans";src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
+.lang-wait body{visibility:hidden}
+.langs{display:flex;justify-content:flex-end;gap:2px;background:#fff;border-bottom:1px solid #E4E4EA;padding:0 var(--gut,20px)}
+.langs button{min-height:44px;padding:0 12px;border:0;background:none;color:#555B6B;font:500 .96rem/1 inherit;font-family:inherit;cursor:pointer}
+.langs button:last-child{margin-right:-12px}
+.langs button[aria-pressed=true]{color:#16181F;font-weight:700;box-shadow:inset 0 -3px currentColor}
+.langs button:hover{color:#16181F}
+.langs button:focus-visible{outline:3px solid #16181F;outline-offset:-3px}
+html[lang=ml] :is(h1,h2,h3,h4,strong,summary,b,a,legend){letter-spacing:0}
+html[lang=ml] :is(h1,h2,h3,summary,legend){line-height:1.35}
+html[lang=ml] body{line-height:1.7}
+html[lang=ml] .btn{text-align:center}
+html[lang=ml] .top nav{column-gap:16px}
+html[lang=ml] .top nav a{font-size:.92rem;line-height:1.35}
+html[lang=ml] .top nav a.help{text-align:center}
+@media (min-width:1200px){html[lang=ml] .top nav a{white-space:nowrap}}
+html[lang=ml] .hoist h1{font-size:clamp(2.6rem,5.4vw,5rem)}
+@media (max-width:370px){html[lang=ml] body{overflow-wrap:anywhere}html[lang=ml] .top nav{column-gap:8px}html[lang=ml] .top nav a{font-size:.86rem}}
+@media (min-width:561px) and (max-width:1200px){html[lang=ml] .season .when{flex:0 1 auto;max-width:56%}}

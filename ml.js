@@ -1,0 +1,23 @@
+// Malayalam for index.html. See shared/lang.js for how entries work.
+arabexDict({
+"Arab Scholarships | Arabex International": "അറബ് സ്കോളർഷിപ്പുകൾ | Arabex International",
+"Language": "ഭാഷ",
+"WhatsApp us": "വാട്സ്ആപ്പ്",
+"Arab": "അറബ്",
+"Scholarships": "സ്കോളർഷിപ്പുകൾ",
+"Choose the country where you want to study. We help you get there.": "പഠിക്കാൻ ആഗ്രഹിക്കുന്ന രാജ്യം തിരഞ്ഞെടുക്കൂ. അവിടെയെത്താൻ ഞങ്ങൾ സഹായിക്കാം.",
+"Saudi Arabia": "സൗദി അറേബ്യ",
+"Diploma to PhD": "ഡിപ്ലോമ മുതൽ PhD വരെ",
+"Qatar": "ഖത്തർ",
+"School, master’s, PhD": "സ്കൂൾ, മാസ്റ്റേഴ്സ്, PhD",
+"UAE": "യുഎഇ",
+"Coming soon": "ഉടൻ വരുന്നു",
+"Kuwait": "കുവൈത്ത്",
+"Oman": "ഒമാൻ",
+"From your first question to your arrival": "ആദ്യത്തെ ചോദ്യം മുതൽ അവിടെ എത്തുന്നതുവരെ",
+"Arabex guides you to suitable programs, translates your documents and helps you complete your application. We charge a service fee for this help.": "നിങ്ങൾക്ക് പറ്റിയ കോഴ്സുകൾ കണ്ടെത്താനും രേഖകൾ വിവർത്തനം ചെയ്യാനും അപേക്ഷ പൂർത്തിയാക്കാനും Arabex സഹായിക്കുന്നു. ഈ സഹായത്തിന് ഞങ്ങൾ സേവന ഫീസ് ഈടാക്കുന്നുണ്ട്.",
+"We are independent. Universities and governments make every admission decision, and nobody can guarantee you a seat.": "ഞങ്ങൾ ഒരു സ്വതന്ത്ര സ്ഥാപനമാണ്. പ്രവേശനം തീരുമാനിക്കുന്നത് യൂണിവേഴ്സിറ്റികളും സർക്കാരുകളുമാണ്. സീറ്റ് ഉറപ്പുതരാൻ ആർക്കും കഴിയില്ല.",
+"WhatsApp channel": "വാട്സ്ആപ്പ് ചാനൽ",
+"WhatsApp: +91 79945 14263": "വാട്സ്ആപ്പ്: +91 79945 14263",
+"Designed by <1/>": "രൂപകൽപ്പന: <1/>",
+});

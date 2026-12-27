@@ -4262,9 +4262,18 @@ window.PROGRAMS = [{"uni":"King Khalid University","city":"Abha","site":"https:/
 </script>
 <script type="text/x-dc" data-dc-script data-props='{"startView": {"editor": "enum", "options": ["home", "programs", "apply"], "default": "home", "tsType": "string", "section": "Pages"}, "whatsappNumber": {"editor": "text", "default": "917994514263", "tsType": "string", "section": "Contact"}, "stepped": {"editor": "boolean", "default": true, "tsType": "boolean", "section": "Form"}}'>
 class Component extends DCLogic {
+  // English or Malayalam carries over between this portal and the other pages (shared/lang.js).
+  savedLang() {
+    try { return localStorage.getItem("arabex-lang") === "ml" ? "ml" : "en"; } catch (e) { return "en"; }
+  }
+  pickLang(lang) {
+    try { localStorage.setItem("arabex-lang", lang); } catch (e) {}
+    this.setState({ lang, langMenu: false });
+  }
+
   state = {
     step: 1, sent: false, lastLink: "", showErrors: false, same: false, ack: false,
-    dir: 1, glow: 0, tip: null, fab: false, faq: false, uni: false, lang: "en", langMenu: false,
+    dir: 1, glow: 0, tip: null, fab: false, faq: false, uni: false, lang: this.savedLang(), langMenu: false,
     view: null, prQ: "", prSel: {}, prPage: 1, prUniQ: "", prUniOpen: false,
     f: { fullName:"", gender:"", dob:"", nationality:"", country:"", saudiStatus:"", place:"", mobileCode:"", mobile:"", whatsappCode:"", whatsapp:"", email:"",
          qualification:"", board:"", year:"", marks:"", stream:"",
@@ -5437,8 +5446,8 @@ class Component extends DCLogic {
       langMenu: !!s.langMenu,
       langCaret: s.langMenu ? "rotate(180deg)" : "rotate(0deg)",
       toggleLangMenu: () => this.setState(st => ({ langMenu: !st.langMenu })),
-      setEn: () => this.setState({ lang: "en", langMenu: false }),
-      setMl: () => this.setState({ lang: "ml", langMenu: false }),
+      setEn: () => this.pickLang("en"),
+      setMl: () => this.pickLang("ml"),
       setUr: () => this.setState({ lang: "ur", langMenu: false }),
       f, e,
       inSaudi: /saudi|ksa|السعود/i.test(f.country),
