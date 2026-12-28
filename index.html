@@ -36,6 +36,14 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .logo img{display:block;width:128px;height:auto}
 .chat{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;font-size:.94rem;text-decoration:none}
 .chat:hover{background:#2C3B61}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #E4E4EA;padding:0 20px}
+.strip .langs{padding:0;border:0}
+.channel{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 13px 0 9px;border:1px solid #B9DCC8;border-radius:99px;background:#F1F9F4;color:#0B5A33;font-weight:500;font-size:.84rem;line-height:1.2;text-decoration:none;transition:background .15s,border-color .15s}
+.channel::after{content:"";position:absolute;inset:-8px 0}
+.channel:hover{background:#E1F3E8;border-color:#0B7A43}
+.channel svg{flex:none;width:16px;height:16px;color:#128C4B}
+@media(max-width:480px){.strip .langs button{padding:0 8px;font-size:.88rem}.strip .langs button:last-child{margin-right:-8px}}
+@media(max-width:374px){.channel{padding:0 9px 0 7px;gap:4px;font-size:.76rem}.channel svg{width:14px;height:14px}.strip .langs button{padding:0 6px;font-size:.84rem}.strip .langs button:last-child{margin-right:-6px}}
 .title{padding-top:26px}
 .title h1{font-weight:700;font-size:clamp(2.3rem,10.4vw,5rem);line-height:1.03;letter-spacing:-.04em}
 .title h1 span{display:block}

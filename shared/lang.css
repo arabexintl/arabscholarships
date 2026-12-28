@@ -1,16 +1,10 @@
-/* Top strip with the WhatsApp channel tab and language switch, and Malayalam letters for each typeface the pages use */
+/* Language switch, and Malayalam letters for each typeface the pages use */
 @font-face{font-family:Alexandria;src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
 @font-face{font-family:"Public Sans";src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
 @font-face{font-family:Changa;src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
 @font-face{font-family:"Albert Sans";src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC}
 .lang-wait body{visibility:hidden}
-.strip{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border-bottom:1px solid #E4E4EA;padding:0 var(--gut,20px)}
-.strip .channel{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 13px 0 9px;border:1px solid #B9DCC8;border-radius:99px;background:#F1F9F4;color:#0B5A33;font-weight:500;font-size:.84rem;line-height:1.2;text-decoration:none;transition:background .15s,border-color .15s}
-.strip .channel::after{content:"";position:absolute;inset:-8px 0}
-.strip .channel:hover{background:#E1F3E8;border-color:#0B7A43;color:#0B5A33}
-.strip .channel:focus-visible{outline:3px solid #16181F;outline-offset:2px}
-.strip .channel svg{flex:none;width:16px;height:16px;color:#128C4B}
-.langs{display:flex;gap:2px}
+.langs{display:flex;justify-content:flex-end;gap:2px;background:#fff;border-bottom:1px solid #E4E4EA;padding:0 var(--gut,20px)}
 .langs button{min-height:44px;padding:0 12px;border:0;background:none;color:#555B6B;font:500 .96rem/1 inherit;font-family:inherit;cursor:pointer}
 .langs button:last-child{margin-right:-12px}
 .langs button[aria-pressed=true]{color:#16181F;font-weight:700;box-shadow:inset 0 -3px currentColor}
@@ -27,5 +21,3 @@ html[lang=ml] .top nav a.help{text-align:center}
 html[lang=ml] .hoist h1{font-size:clamp(2.6rem,5.4vw,5rem)}
 @media (max-width:370px){html[lang=ml] body{overflow-wrap:anywhere}html[lang=ml] .top nav{column-gap:8px}html[lang=ml] .top nav a{font-size:.86rem}}
 @media (min-width:561px) and (max-width:1200px){html[lang=ml] .season .when{flex:0 1 auto;max-width:56%}}
-@media (max-width:480px){.langs button{padding:0 8px;font-size:.88rem}.langs button:last-child{margin-right:-8px}}
-@media (max-width:374px){.strip .channel{padding:0 9px 0 7px;gap:4px;font-size:.76rem}.strip .channel svg{width:14px;height:14px}.langs button{padding:0 6px;font-size:.84rem}.langs button:last-child{margin-right:-6px}}

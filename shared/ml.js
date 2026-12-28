@@ -1,6 +1,5 @@
 // Malayalam for the UAE, Kuwait and Oman pages. See shared/lang.js for how entries work.
 arabexDict({
-"WhatsApp channel": "വാട്സ്ആപ്പ് ചാനൽ",
 "Skip to content": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
 "Language": "ഭാഷ",
 "Arabex International: all countries": "Arabex International: എല്ലാ രാജ്യങ്ങളും",
