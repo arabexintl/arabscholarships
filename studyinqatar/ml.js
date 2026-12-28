@@ -1,6 +1,7 @@
 // Malayalam for the Study in Qatar pages. See shared/lang.js for how entries work.
 // Program names stay in English, because that is how the universities list them.
 arabexDict({
+"WhatsApp channel": "വാട്സ്ആപ്പ് ചാനൽ",
 // Header, footer and shared blocks
 "Study in Qatar | Arabex International": "ഖത്തറിൽ പഠിക്കാം | Arabex International",
 "Skip to content": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
