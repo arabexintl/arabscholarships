@@ -5686,7 +5686,7 @@ class Component extends DCLogic {
         }
         syn = [...new Set(syn)].filter(w => w && terms.indexOf(w) < 0);
 
-        const TAG = { Official: { bg:"#EDF6F0", fg:"#006C35", bc:"#C6E0D0", dot:"#006C35" }, Field: { bg:"#F2F4F3", fg:"#5B7A78", bc:"#DCE4E1", dot:"#8FA5A0" } };
+        const TAG = { Official: { bg:"#EDF6F0", fg:"#006C35", bc:"#C6E0D0", dot:"#006C35" }, Field: { bg:"#F2F4F3", fg:"#5B7A78", bc:"#DCE4E1", dot:"#8FA5A0" }, Verify: { bg:"#FDF1F0", fg:"#8C1D17", bc:"#F1C9C5", dot:"#8C1D17" } };
         const shape = (x) => ({
           q: x.qq, a: x.aa, open: terms.length > 0,
           hasL: x.list.length > 0, l: x.list.map(v => ({ v })),
