@@ -36,14 +36,11 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .logo img{display:block;width:128px;height:auto}
 .chat{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;font-size:.94rem;text-decoration:none}
 .chat:hover{background:#2C3B61}
-.strip{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #E4E4EA;padding:0 20px}
-.strip .langs{padding:0;border:0}
-.channel{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 13px 0 9px;border:1px solid #B9DCC8;border-radius:99px;background:#F1F9F4;color:#0B5A33;font-weight:500;font-size:.84rem;line-height:1.2;text-decoration:none;transition:background .15s,border-color .15s}
-.channel::after{content:"";position:absolute;inset:-8px 0}
-.channel:hover{background:#E1F3E8;border-color:#0B7A43}
-.channel svg{flex:none;width:16px;height:16px;color:#128C4B}
-@media(max-width:480px){.strip .langs button{padding:0 8px;font-size:.88rem}.strip .langs button:last-child{margin-right:-8px}}
-@media(max-width:374px){.channel{padding:0 9px 0 7px;gap:4px;font-size:.76rem}.channel svg{width:14px;height:14px}.strip .langs button{padding:0 6px;font-size:.84rem}.strip .langs button:last-child{margin-right:-6px}}
+.follow{width:100%;max-width:760px;margin-inline:auto;padding:48px 20px 40px;text-align:center}
+.follow h2{font-size:clamp(1.25rem,4.4vw,1.7rem);font-weight:600;letter-spacing:-.02em;line-height:1.35;text-wrap:balance}
+.follow a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;margin-top:20px;padding:0 24px;border-radius:99px;background:#0B7A43;color:#fff;font-weight:600;font-size:1.06rem;text-decoration:none;transition:background .15s}
+.follow a:hover{background:#086236}
+.follow svg{flex:none;width:22px;height:22px}
 .title{padding-top:26px}
 .title h1{font-weight:700;font-size:clamp(2.3rem,10.4vw,5rem);line-height:1.03;letter-spacing:-.04em}
 .title h1 span{display:block}
@@ -103,7 +100,7 @@ footer .credit a{gap:.3em}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="arch" clipPathUnits="objectBoundingBox"><path d="M0 1V.4C0 .2 .27 .12 .5 0C.73 .12 1 .2 1 .4V1Z"/></clipPath></svg>
-<div class="strip"><a class="channel" href="https://whatsapp.com/channel/0029VbAk2YU1noz0kyWKyI2Q" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1112 20.2zm4.7-6.1c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.7-.8c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3s1 2.6 1.1 2.8a9.2 9.2 0 003.6 3.2c1.7.7 2.1.6 2.6.6s1.6-.5 1.8-1.1.3-1 .2-1.1-.1-.1-.2-.2z"/></svg><span>WhatsApp channel</span></a><div class="langs" role="group" aria-label="Language"><button type="button" lang="en" aria-pressed="true">English</button><button type="button" lang="ml" aria-pressed="false">മലയാളം</button></div></div>
+<div class="langs" role="group" aria-label="Language"><button type="button" lang="en" aria-pressed="true">English</button><button type="button" lang="ml" aria-pressed="false">മലയാളം</button></div>
 <header class="bar">
   <a class="logo" href="https://arabexinternational.com/"><img src="arabex-logo.png" width="480" height="173" alt="Arabex International"></a>
   <a class="chat" href="https://wa.me/917994514263?text=Hello%20Arabex%20International%2C%20I%20would%20like%20help%20with%20studying%20in%20the%20Arab%20world." target="_blank" rel="noopener">WhatsApp us</a>
@@ -161,6 +158,10 @@ footer .credit a{gap:.3em}
     <p>Arabex guides you to suitable programs, translates your documents and helps you complete your application. We charge a service fee for this help.</p>
     <p>We are independent. Universities and governments make every admission decision, and nobody can guarantee you a seat.</p>
   </div>
+</section>
+<section class="follow">
+  <h2>Follow the Arab Scholarships channel on WhatsApp</h2>
+  <a href="https://whatsapp.com/channel/0029VbAk2YU1noz0kyWKyI2Q" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 1112 20.2zm4.7-6.1c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.1-.2 0-.4.1-.5l.7-.8c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.3.3-.9 1-.9 2.3s1 2.6 1.1 2.8a9.2 9.2 0 003.6 3.2c1.7.7 2.1.6 2.6.6s1.6-.5 1.8-1.1.3-1 .2-1.1-.1-.1-.2-.2z"/></svg><span>Follow now</span></a>
 </section>
 </main>
 <footer>
