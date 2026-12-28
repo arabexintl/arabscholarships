@@ -17,6 +17,8 @@ arabexDict({
 "From your first question to your arrival": "ആദ്യത്തെ ചോദ്യം മുതൽ അവിടെ എത്തുന്നതുവരെ",
 "Arabex guides you to suitable programs, translates your documents and helps you complete your application. We charge a service fee for this help.": "നിങ്ങൾക്ക് പറ്റിയ കോഴ്സുകൾ കണ്ടെത്താനും രേഖകൾ വിവർത്തനം ചെയ്യാനും അപേക്ഷ പൂർത്തിയാക്കാനും Arabex സഹായിക്കുന്നു. ഈ സഹായത്തിന് ഞങ്ങൾ സേവന ഫീസ് ഈടാക്കുന്നുണ്ട്.",
 "We are independent. Universities and governments make every admission decision, and nobody can guarantee you a seat.": "ഞങ്ങൾ ഒരു സ്വതന്ത്ര സ്ഥാപനമാണ്. പ്രവേശനം തീരുമാനിക്കുന്നത് യൂണിവേഴ്സിറ്റികളും സർക്കാരുകളുമാണ്. സീറ്റ് ഉറപ്പുതരാൻ ആർക്കും കഴിയില്ല.",
+"Follow the Arab Scholarships channel on WhatsApp": "വാട്സ്ആപ്പിൽ അറബ് സ്കോളർഷിപ്പ് ചാനൽ ഫോളോ ചെയ്യൂ",
+"Follow now": "ഇപ്പോൾ ഫോളോ ചെയ്യൂ",
 "WhatsApp channel": "വാട്സ്ആപ്പ് ചാനൽ",
 "WhatsApp: +91 79945 14263": "വാട്സ്ആപ്പ്: +91 79945 14263",
 "Designed by <1/>": "രൂപകൽപ്പന: <1/>",
