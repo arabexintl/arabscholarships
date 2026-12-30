@@ -6,6 +6,7 @@ arabexDict({
 "Arab": "അറബ്",
 "Scholarships": "സ്കോളർഷിപ്പുകൾ",
 "Choose the country where you want to study. We help you get there.": "പഠിക്കാൻ ആഗ്രഹിക്കുന്ന രാജ്യം തിരഞ്ഞെടുക്കൂ. അവിടെയെത്താൻ ഞങ്ങൾ സഹായിക്കാം.",
+"First time here? Choose a country, find what suits you, then follow the steps.": "ആദ്യമായാണോ ഇവിടെ? രാജ്യം തിരഞ്ഞെടുത്ത്, നിങ്ങൾക്ക് പറ്റിയത് കണ്ടെത്തി, ഘട്ടങ്ങൾ പിന്തുടരുക.",
 "Saudi Arabia": "സൗദി അറേബ്യ",
 "Diploma to PhD": "ഡിപ്ലോമ മുതൽ PhD വരെ",
 "Qatar": "ഖത്തർ",
