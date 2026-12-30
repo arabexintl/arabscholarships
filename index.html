@@ -45,6 +45,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .title h1{font-weight:700;font-size:clamp(2.3rem,10.4vw,5rem);line-height:1.03;letter-spacing:-.04em}
 .title h1 span{display:block}
 .title p{margin-top:12px;color:var(--soft);max-width:36ch}
+.title .new{max-width:44ch;color:var(--ink);font-weight:500}
 .arcade{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;padding-top:26px}
 .door{position:relative;display:block;overflow:hidden;aspect-ratio:3/4.3;clip-path:url(#arch);color:#fff;text-decoration:none}
 .sa{grid-column:1/-1;--deep:#0B4A35}.qa{--deep:#6E102D}.ae{--deep:#2C313C}.kw{--deep:#0B4A6B}.om{--deep:#33377A}
@@ -79,7 +80,8 @@ footer .credit a{gap:.3em}
  .title{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-top:min(5vh,40px)}
  .title h1 span{display:inline}
  .title h1{font-size:clamp(3rem,6vw,5.4rem)}
- .title p{font-size:1.1rem;max-width:26ch;padding-bottom:.5em}
+ .title p{font-size:1.1rem;max-width:34ch}
+ .title .intro{padding-bottom:.5em}
  .arcade{display:flex;gap:14px;padding-top:min(5vh,36px);height:min(66vh,600px);min-height:430px;box-sizing:content-box}
  .arcade li{flex:1 1 0;min-width:0;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
  .arcade .sa{flex-grow:1.5}
@@ -109,7 +111,10 @@ footer .credit a{gap:.3em}
 <div class="wrap">
   <div class="title">
     <h1><span>Arab</span> <span>Scholarships</span></h1>
-    <p>Choose the country where you want to study. We help you get there.</p>
+    <div class="intro">
+      <p>Choose the country where you want to study. We help you get there.</p>
+      <p class="new">First time here? Choose a country, find what suits you, then follow the steps.</p>
+    </div>
   </div>
   <ul class="arcade">
     <li class="sa"><a class="door" href="studyinsaudi/">

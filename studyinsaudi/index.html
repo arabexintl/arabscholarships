@@ -187,9 +187,19 @@
   .n-d summary { min-height:52px; display:flex; align-items:center; justify-content:space-between; gap:16px; font-weight:600; cursor:pointer; list-style:none; } .n-d summary::after { content:"+"; font-size:26px; font-weight:400; color:var(--go); } .n-d[open] summary::after { content:"–"; } .n-d p { margin-bottom:16px; }
   .n-pn { display:flex; gap:12px; flex-wrap:wrap; } .n-pn .n-btn { flex:1 1 200px; }
   .n dl { margin:0; display:grid; gap:18px; } .n dt { font-size:15px; color:var(--soft); } .n dd { margin:2px 0 0; font-size:19px; font-weight:500; }
+  html body, body #dc-root, body #dc-root > .sc-host { height:auto; min-height:100%; } /* lets the header stay in view on long screens */
+  .n .n-first { padding-block:36px 0; } .n-first .n-in > div { background:#FFF4DA; border-radius:16px; padding:26px 28px; }
+  .n-first ol { list-style:none; margin:18px 0 22px; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+  .n-first li { display:grid; grid-template-columns:36px minmax(0,1fr); grid-template-rows:auto 1fr; gap:0 12px; } .n-first li > span { grid-row:1/3; width:36px; height:36px; border-radius:50%; background:var(--ink); color:#fff; font-weight:600; display:grid; place-items:center; }
+  .n-first li a { font-weight:600; font-size:18px; line-height:1.35; padding-block:5px; } .n-first em { font-style:normal; font-size:16px; color:var(--soft); }
+  .n .act { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; } button.n-btn { border:0; font-size:17px; cursor:pointer; }
+  #tour-shade { position:fixed; inset:0; z-index:90; } #tour-hole { position:fixed; z-index:91; border-radius:12px; box-shadow:0 0 0 200vmax rgba(6,30,22,.72); outline:3px solid #F2D58A; pointer-events:none; transition:all .25s; }
+  #tour-tip { position:fixed; z-index:92; background:#fff; border-radius:16px; padding:18px 22px; width:min(350px,calc(100vw - 32px)); box-shadow:0 14px 40px rgba(0,0,0,.3); } #tour-tip p { margin:4px 0 14px; } #tour-tip small { font-size:14px; color:var(--soft); } #tour-tip .act { justify-content:space-between; } #tour-tip .n-btn { min-height:46px; padding:8px 22px; }
+  #tour-x { background:none; border:0; color:var(--go); font-weight:600; font-size:16px; text-decoration:underline; min-height:44px; padding:0 4px; cursor:pointer; }
+  @media (max-width:760px) { .n-first ol { grid-template-columns:minmax(0,1fr); gap:16px; } .n-first .n-in > div { padding:22px 20px; } }
   @media (max-width:1080px) { .n-logo { display:none; } }
   @media (max-width:900px) {
-    .n-hdr nav { display:none; } .n-hdr .n-in { min-height:56px; gap:10px; } .n-crumb { font-size:14.5px; gap:0 6px; } .n-crumb a.cur { min-height:0; }
+    .n-hdr nav { display:none; } .n-hdr .n-in { min-height:56px; gap:10px; } .n-crumb { font-size:14.5px; gap:0 6px; } .n-crumb a { min-height:34px; } .n-crumb a.cur { min-height:0; }
     .n-tabs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); position:fixed; inset:auto 0 0; z-index:65; background:#fff; border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom,0); }
     .n-tabs a { min-height:62px; padding:7px 2px; display:grid; align-content:center; justify-items:center; gap:3px; font-size:12.5px; font-weight:600; line-height:1.25; text-align:center; text-decoration:none; color:var(--ink); }
     .n-tabs a[aria-current="page"] { color:var(--go); } .n-tabs svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
@@ -250,6 +260,7 @@
 <path d="M70 292L90 150 110 292ZM89 150V126h2v24z"></path><circle cx="90" cy="168" r="6" fill="#F4EBD3"></circle></g>
 <path fill="#0B4A35" d="M0 276Q80 248 160 272T300 262V400H0Z"></path><g transform="translate(236 214) scale(1)" fill="none" stroke="#0B4A35" stroke-linecap="round"><path d="M0 0Q-3 30 2 64" stroke-width="5"></path><g stroke-width="4.5"><path d="M0 0Q-14 -16 -30 -2"></path><path d="M0 0Q-10 -22 -22 -20"></path><path d="M0 0Q0 -22 4 -32"></path><path d="M0 0Q12 -20 24 -18"></path><path d="M0 0Q14 -14 30 0"></path></g></g><g transform="translate(262 232) scale(0.78)" fill="none" stroke="#0B4A35" stroke-linecap="round"><path d="M0 0Q-3 30 2 64" stroke-width="5"></path><g stroke-width="4.5"><path d="M0 0Q-14 -16 -30 -2"></path><path d="M0 0Q-10 -22 -22 -20"></path><path d="M0 0Q0 -22 4 -32"></path><path d="M0 0Q12 -20 24 -18"></path><path d="M0 0Q14 -14 30 0"></path></g></g></svg></div></div></div>
   <div class="n-status"><div class="n-in"><p><strong><span class="dot" style="background:{{ cyDot }}"></span>{{ cyText }}.</strong> {{ cyLabel }}. {{ cyNote }}</p><a href="https://whatsapp.com/channel/0029VbAk2YU1noz0kyWKyI2Q" target="_blank" rel="noopener">{{ t.nTell }}</a></div></div>
+  <section class="n-first"><div class="n-in"><div><h2>{{ t.fT }}</h2><ol><li><span>1</span><a href="#route">{{ t.f1t }}</a><em>{{ t.f1d }}</em></li><li><span>2</span><a href="#step-1">{{ t.f2t }}</a><em>{{ t.f2d }}</em></li><li><span>3</span><a href="#step-4">{{ t.f3t }}</a><em>{{ t.f3d }}</em></li></ol><div class="act"><button id="tour-go" class="n-btn" type="button" onClick="{{ n.tour }}">{{ t.fBtn }}</button><span>{{ t.fN }}</span></div></div></div></section>
   <section><div class="n-in"><h2>{{ t.nJour }}</h2><sc-if value="{{ n.closed }}" hint-placeholder-val="{{ true }}"><p>{{ t.nJourS }}</p></sc-if><ol class="n-steps"><sc-for list="{{ n.steps }}" as="s" hint-placeholder-count="8"><li><a href="{{ s.href }}"><i><span>{{ s.k }}</span></i><b>{{ s.t }}</b><em>{{ s.d }}</em></a></li></sc-for></ol></div></section>
   <section style="padding-top:0"><div class="n-in"><h2>{{ t.nDo }}</h2><div class="n-rows"><a href="#route"><b>{{ t.nFind }}</b><span>{{ t.nD1 }}</span></a><a href="#steps"><b>{{ t.nL2 }}</b><span>{{ t.nD2 }}</span></a><a href="#programs"><b>{{ t.nL3 }}</b><span>{{ t.nD3 }}</span></a><a href="#help"><b>{{ t.nL4 }}</b><span>{{ t.nD4 }}</span></a></div>
   <p class="n-also"><a href="#guide">{{ t.gdTitle1 }}</a><a href="#institutions">{{ t.tabUni }}</a><a href="#housing">{{ t.tabHo }}</a></p></div></section>
@@ -4569,7 +4580,22 @@ class Component extends DCLogic {
   "nN5": "Weeks to many months",
   "nN6": "Time varies widely",
   "nN7": "After final acceptance",
-  "nN8": "Housing and first days"
+  "nN8": "Housing and first days",
+  "fT": "First time here? Do these three things",
+  "f1t": "Find your route",
+  "f1d": "See where to apply. Takes one minute.",
+  "f2t": "Prepare steps 1 to 3",
+  "f2d": "Collect and translate your documents early.",
+  "f3t": "Apply on the official portal",
+  "f3d": "When the window is open. If you get stuck, ask us.",
+  "fBtn": "Show me around the site",
+  "fN": "5 short stops",
+  "tr1": "Start here. Choose your situation, and see where to apply, which tests you need and how funding works.",
+  "tr2": "Eight short pages, from documents to visa and arrival. Read them in order.",
+  "tr3": "Find a program by university, level, language and funding.",
+  "tr4": "Have a doubt? Look here first. You will also find universities and housing agents.",
+  "tr5": "Still stuck? Send us the form or a WhatsApp message.",
+  "tDone": "Done"
  },
  "ml": {
   "nSA": "സൗദി അറേബ്യ",
@@ -4608,7 +4634,22 @@ class Component extends DCLogic {
   "nN5": "ആഴ്ചകൾ മുതൽ പല മാസങ്ങൾ വരെ",
   "nN6": "സമയം വ്യത്യാസപ്പെടും",
   "nN7": "അന്തിമ പ്രവേശനത്തിന് ശേഷം",
-  "nN8": "താമസവും ആദ്യ ദിവസങ്ങളും"
+  "nN8": "താമസവും ആദ്യ ദിവസങ്ങളും",
+  "fT": "ആദ്യമായാണോ ഇവിടെ? ഈ മൂന്ന് കാര്യങ്ങൾ ചെയ്യൂ",
+  "f1t": "നിങ്ങളുടെ വഴി കണ്ടെത്തുക",
+  "f1d": "എവിടെ അപേക്ഷിക്കണമെന്ന് അറിയാം. ഒരു മിനിറ്റ് മതി.",
+  "f2t": "1 മുതൽ 3 വരെയുള്ള ഘട്ടങ്ങൾ തയ്യാറാക്കുക",
+  "f2d": "രേഖകൾ നേരത്തേ ശേഖരിച്ച് വിവർത്തനം ചെയ്യുക.",
+  "f3t": "ഔദ്യോഗിക പോർട്ടലിൽ അപേക്ഷിക്കുക",
+  "f3d": "അപേക്ഷ തുറന്നിരിക്കുമ്പോൾ. സംശയം വന്നാൽ ഞങ്ങളോട് ചോദിക്കൂ.",
+  "fBtn": "സൈറ്റ് പരിചയപ്പെടുത്തൂ",
+  "fN": "5 ചെറിയ സന്ദേശങ്ങൾ",
+  "tr1": "ഇവിടെ തുടങ്ങുക. നിങ്ങളുടെ സാഹചര്യം തിരഞ്ഞെടുത്താൽ എവിടെ അപേക്ഷിക്കണം, ഏത് ടെസ്റ്റ് വേണം, ഫണ്ടിംഗ് എങ്ങനെ എന്ന് കാണാം.",
+  "tr2": "രേഖകൾ മുതൽ വിസയും യാത്രയും വരെ എട്ട് ചെറിയ പേജുകൾ. ക്രമത്തിൽ വായിക്കുക.",
+  "tr3": "യൂണിവേഴ്സിറ്റി, ലെവൽ, ഭാഷ, ഫണ്ടിംഗ് എന്നിവ പ്രകാരം കോഴ്സ് കണ്ടെത്താം.",
+  "tr4": "സംശയമുണ്ടോ? ആദ്യം ഇവിടെ നോക്കുക. യൂണിവേഴ്സിറ്റികളും താമസ ഏജന്റുമാരും ഇവിടെയുണ്ട്.",
+  "tr5": "എന്നിട്ടും വ്യക്തമായില്ലേ? ഫോം പൂരിപ്പിച്ചോ വാട്സ്ആപ്പിലോ ഞങ്ങളെ അറിയിക്കൂ.",
+  "tDone": "കഴിഞ്ഞു"
  },
  "ur": {
   "nSA": "سعودی عرب",
@@ -4647,7 +4688,22 @@ class Component extends DCLogic {
   "nN5": "ہفتوں سے کئی مہینوں تک",
   "nN6": "وقت مختلف ہوتا ہے",
   "nN7": "حتمی قبولیت کے بعد",
-  "nN8": "رہائش اور پہلے دن"
+  "nN8": "رہائش اور پہلے دن",
+  "fT": "پہلی بار آئے ہیں؟ یہ تین کام کریں",
+  "f1t": "اپنا راستہ تلاش کریں",
+  "f1d": "دیکھیں کہ کہاں درخواست دینی ہے۔ ایک منٹ لگتا ہے۔",
+  "f2t": "مرحلہ 1 سے 3 کی تیاری کریں",
+  "f2d": "اپنی دستاویزات جلد جمع کریں اور ترجمہ کروائیں۔",
+  "f3t": "سرکاری پورٹل پر درخواست دیں",
+  "f3d": "جب درخواستیں کھلی ہوں۔ کہیں رک جائیں تو ہم سے پوچھیں۔",
+  "fBtn": "مجھے سائٹ دکھائیں",
+  "fN": "5 مختصر پیغامات",
+  "tr1": "یہاں سے شروع کریں۔ اپنی صورتحال منتخب کریں اور دیکھیں کہ کہاں درخواست دینی ہے، کون سے ٹیسٹ چاہییں اور فنڈنگ کیسے ہوتی ہے۔",
+  "tr2": "دستاویزات سے ویزا اور آمد تک آٹھ مختصر صفحات۔ ترتیب سے پڑھیں۔",
+  "tr3": "یونیورسٹی، سطح، زبان اور فنڈنگ کے لحاظ سے پروگرام تلاش کریں۔",
+  "tr4": "کوئی سوال ہے؟ پہلے یہاں دیکھیں۔ یونیورسٹیاں اور رہائشی ایجنٹ بھی یہیں ملیں گے۔",
+  "tr5": "اب بھی مشکل ہے؟ ہمیں فارم یا واٹس ایپ پیغام بھیجیں۔",
+  "tDone": "ہو گیا"
  },
  "id": {
   "nSA": "Arab Saudi",
@@ -4686,7 +4742,22 @@ class Component extends DCLogic {
   "nN5": "Beberapa minggu hingga berbulan-bulan",
   "nN6": "Waktunya sangat bervariasi",
   "nN7": "Setelah penerimaan akhir",
-  "nN8": "Tempat tinggal dan hari-hari pertama"
+  "nN8": "Tempat tinggal dan hari-hari pertama",
+  "fT": "Baru pertama kali di sini? Lakukan tiga hal ini",
+  "f1t": "Temukan jalur Anda",
+  "f1d": "Lihat ke mana harus mendaftar. Hanya satu menit.",
+  "f2t": "Siapkan langkah 1 sampai 3",
+  "f2d": "Kumpulkan dan terjemahkan dokumen Anda lebih awal.",
+  "f3t": "Daftar di portal resmi",
+  "f3d": "Saat pendaftaran dibuka. Jika ada kendala, tanyakan kepada kami.",
+  "fBtn": "Tunjukkan isi situs ini",
+  "fN": "5 pesan singkat",
+  "tr1": "Mulai di sini. Pilih situasi Anda, lalu lihat ke mana mendaftar, tes apa yang diperlukan, dan bagaimana pendanaannya.",
+  "tr2": "Delapan halaman singkat, dari dokumen hingga visa dan kedatangan. Baca secara berurutan.",
+  "tr3": "Cari program menurut universitas, jenjang, bahasa, dan pendanaan.",
+  "tr4": "Punya pertanyaan? Lihat di sini dulu. Daftar universitas dan agen perumahan juga ada di sini.",
+  "tr5": "Masih bingung? Kirim formulir atau pesan WhatsApp kepada kami.",
+  "tDone": "Selesai"
  },
  "fr": {
   "nSA": "Arabie saoudite",
@@ -4725,7 +4796,22 @@ class Component extends DCLogic {
   "nN5": "De quelques semaines à plusieurs mois",
   "nN6": "Délai très variable",
   "nN7": "Après l'acceptation finale",
-  "nN8": "Logement et premiers jours"
+  "nN8": "Logement et premiers jours",
+  "fT": "Première visite ? Faites ces trois choses",
+  "f1t": "Trouvez votre parcours",
+  "f1d": "Voyez où postuler. Une minute suffit.",
+  "f2t": "Préparez les étapes 1 à 3",
+  "f2d": "Rassemblez et traduisez vos documents à l'avance.",
+  "f3t": "Postulez sur le portail officiel",
+  "f3d": "Quand les candidatures sont ouvertes. En cas de blocage, demandez-nous.",
+  "fBtn": "Me faire visiter le site",
+  "fN": "5 messages courts",
+  "tr1": "Commencez ici. Choisissez votre situation et voyez où postuler, quels tests passer et comment fonctionne le financement.",
+  "tr2": "Huit courtes pages, des documents au visa et à l'arrivée. Lisez-les dans l'ordre.",
+  "tr3": "Trouvez un programme par université, niveau, langue et financement.",
+  "tr4": "Un doute ? Regardez d'abord ici. Vous y trouverez aussi les universités et les agents de logement.",
+  "tr5": "Toujours bloqué ? Envoyez-nous le formulaire ou un message WhatsApp.",
+  "tDone": "Terminé"
  },
  "de": {
   "nSA": "Saudi-Arabien",
@@ -4764,7 +4850,22 @@ class Component extends DCLogic {
   "nN5": "Wochen bis viele Monate",
   "nN6": "Dauer sehr unterschiedlich",
   "nN7": "Nach der endgültigen Zusage",
-  "nN8": "Wohnen und erste Tage"
+  "nN8": "Wohnen und erste Tage",
+  "fT": "Zum ersten Mal hier? Tun Sie diese drei Dinge",
+  "f1t": "Finden Sie Ihren Weg",
+  "f1d": "Sehen Sie, wo Sie sich bewerben. Dauert eine Minute.",
+  "f2t": "Bereiten Sie die Schritte 1 bis 3 vor",
+  "f2d": "Sammeln und übersetzen Sie Ihre Unterlagen frühzeitig.",
+  "f3t": "Bewerben Sie sich im offiziellen Portal",
+  "f3d": "Sobald die Bewerbung offen ist. Wenn Sie nicht weiterkommen, fragen Sie uns.",
+  "fBtn": "Website kurz zeigen",
+  "fN": "5 kurze Hinweise",
+  "tr1": "Beginnen Sie hier. Wählen Sie Ihre Situation und sehen Sie, wo Sie sich bewerben, welche Tests nötig sind und wie die Finanzierung funktioniert.",
+  "tr2": "Acht kurze Seiten, von den Unterlagen bis zu Visum und Ankunft. Lesen Sie sie der Reihe nach.",
+  "tr3": "Finden Sie Studiengänge nach Universität, Abschluss, Sprache und Finanzierung.",
+  "tr4": "Eine Frage? Schauen Sie zuerst hier. Sie finden hier auch Universitäten und Wohnungsagenten.",
+  "tr5": "Kommen Sie nicht weiter? Senden Sie uns das Formular oder eine WhatsApp-Nachricht.",
+  "tDone": "Fertig"
  },
  "hi": {
   "nSA": "सऊदी अरब",
@@ -4803,7 +4904,22 @@ class Component extends DCLogic {
   "nN5": "हफ़्तों से कई महीनों तक",
   "nN6": "समय अलग-अलग होता है",
   "nN7": "अंतिम स्वीकृति के बाद",
-  "nN8": "आवास और शुरुआती दिन"
+  "nN8": "आवास और शुरुआती दिन",
+  "fT": "पहली बार आए हैं? ये तीन काम करें",
+  "f1t": "अपना रास्ता खोजें",
+  "f1d": "देखें कि कहाँ आवेदन करना है। एक मिनट लगता है।",
+  "f2t": "चरण 1 से 3 की तैयारी करें",
+  "f2d": "अपने दस्तावेज़ जल्दी जुटाएँ और अनुवाद कराएँ।",
+  "f3t": "आधिकारिक पोर्टल पर आवेदन करें",
+  "f3d": "जब आवेदन खुले हों। कहीं अटकें तो हमसे पूछें।",
+  "fBtn": "मुझे साइट दिखाएँ",
+  "fN": "5 छोटे संदेश",
+  "tr1": "यहाँ से शुरू करें। अपनी स्थिति चुनें और देखें कि कहाँ आवेदन करना है, कौन से टेस्ट चाहिए और फंडिंग कैसे मिलती है।",
+  "tr2": "दस्तावेज़ों से वीज़ा और आगमन तक आठ छोटे पेज। क्रम से पढ़ें।",
+  "tr3": "विश्वविद्यालय, स्तर, भाषा और फंडिंग के अनुसार कोर्स खोजें।",
+  "tr4": "कोई सवाल है? पहले यहाँ देखें। विश्वविद्यालय और आवास एजेंट भी यहीं मिलेंगे।",
+  "tr5": "अब भी दिक्कत है? हमें फ़ॉर्म या व्हाट्सएप संदेश भेजें।",
+  "tDone": "हो गया"
  },
  "es": {
   "nSA": "Arabia Saudí",
@@ -4842,7 +4958,22 @@ class Component extends DCLogic {
   "nN5": "De semanas a muchos meses",
   "nN6": "El tiempo varía mucho",
   "nN7": "Tras la aceptación final",
-  "nN8": "Alojamiento y primeros días"
+  "nN8": "Alojamiento y primeros días",
+  "fT": "¿Es tu primera visita? Haz estas tres cosas",
+  "f1t": "Encuentra tu ruta",
+  "f1d": "Mira dónde presentar la solicitud. Solo un minuto.",
+  "f2t": "Prepara los pasos 1 a 3",
+  "f2d": "Reúne y traduce tus documentos con tiempo.",
+  "f3t": "Solicita en el portal oficial",
+  "f3d": "Cuando el plazo esté abierto. Si te atascas, pregúntanos.",
+  "fBtn": "Enséñame el sitio",
+  "fN": "5 mensajes breves",
+  "tr1": "Empieza aquí. Elige tu situación y mira dónde solicitar, qué pruebas necesitas y cómo funciona la financiación.",
+  "tr2": "Ocho páginas breves, de los documentos al visado y la llegada. Léelas en orden.",
+  "tr3": "Busca un programa por universidad, nivel, idioma y financiación.",
+  "tr4": "¿Tienes dudas? Mira primero aquí. También encontrarás universidades y agentes de vivienda.",
+  "tr5": "¿Sigues con dudas? Envíanos el formulario o un mensaje de WhatsApp.",
+  "tDone": "Listo"
  },
  "zh": {
   "nSA": "沙特阿拉伯",
@@ -4881,7 +5012,22 @@ class Component extends DCLogic {
   "nN5": "数周至数月",
   "nN6": "时间差异很大",
   "nN7": "最终录取之后",
-  "nN8": "住宿与最初几天"
+  "nN8": "住宿与最初几天",
+  "fT": "第一次来？请先做这三件事",
+  "f1t": "找到您的路线",
+  "f1d": "查看在哪里申请，只需一分钟。",
+  "f2t": "准备第 1 至 3 步",
+  "f2d": "尽早收集并翻译您的材料。",
+  "f3t": "在官方平台申请",
+  "f3d": "在申请开放期间提交。遇到困难可以问我们。",
+  "fBtn": "带我了解网站",
+  "fN": "5 条简短提示",
+  "tr1": "从这里开始。选择您的情况，查看在哪里申请、需要哪些考试以及资助方式。",
+  "tr2": "八个简短页面，从材料到签证和抵达。请按顺序阅读。",
+  "tr3": "按大学、学历、语言和资助方式查找课程。",
+  "tr4": "有疑问？先看这里。这里还有大学名单和租房中介。",
+  "tr5": "仍有困难？请提交表格或发送 WhatsApp 消息给我们。",
+  "tDone": "完成"
  },
  "ru": {
   "nSA": "Саудовская Аравия",
@@ -4920,7 +5066,22 @@ class Component extends DCLogic {
   "nN5": "От недель до многих месяцев",
   "nN6": "Сроки сильно различаются",
   "nN7": "После окончательного зачисления",
-  "nN8": "Жильё и первые дни"
+  "nN8": "Жильё и первые дни",
+  "fT": "Впервые здесь? Сделайте три вещи",
+  "f1t": "Найдите свой путь",
+  "f1d": "Узнайте, куда подавать заявку. Это займёт минуту.",
+  "f2t": "Подготовьте шаги 1–3",
+  "f2d": "Соберите и переведите документы заранее.",
+  "f3t": "Подайте заявку на официальном портале",
+  "f3d": "Когда приём открыт. Если возникнут трудности, спросите нас.",
+  "fBtn": "Показать, что где находится",
+  "fN": "5 коротких подсказок",
+  "tr1": "Начните здесь. Выберите свою ситуацию и узнайте, куда подавать заявку, какие нужны тесты и как устроено финансирование.",
+  "tr2": "Восемь коротких страниц: от документов до визы и прибытия. Читайте по порядку.",
+  "tr3": "Найдите программу по университету, уровню, языку и финансированию.",
+  "tr4": "Есть вопрос? Сначала посмотрите здесь. Тут же список университетов и агентов по жилью.",
+  "tr5": "Всё ещё сложно? Отправьте нам форму или сообщение в WhatsApp.",
+  "tDone": "Готово"
  },
  "tr": {
   "nSA": "Suudi Arabistan",
@@ -4959,7 +5120,22 @@ class Component extends DCLogic {
   "nN5": "Haftalardan aylara kadar",
   "nN6": "Süre çok değişir",
   "nN7": "Kesin kabulden sonra",
-  "nN8": "Konaklama ve ilk günler"
+  "nN8": "Konaklama ve ilk günler",
+  "fT": "İlk kez mi buradasınız? Bu üç şeyi yapın",
+  "f1t": "Yolunuzu bulun",
+  "f1d": "Nereye başvuracağınızı görün. Bir dakika sürer.",
+  "f2t": "1–3. adımları hazırlayın",
+  "f2d": "Belgelerinizi erkenden toplayın ve çevirtin.",
+  "f3t": "Resmî portalda başvurun",
+  "f3d": "Başvurular açıkken. Takılırsanız bize sorun.",
+  "fBtn": "Bana siteyi gezdir",
+  "fN": "5 kısa mesaj",
+  "tr1": "Buradan başlayın. Durumunuzu seçin; nereye başvuracağınızı, hangi sınavların gerektiğini ve finansmanın nasıl işlediğini görün.",
+  "tr2": "Belgelerden vizeye ve varışa kadar sekiz kısa sayfa. Sırayla okuyun.",
+  "tr3": "Üniversite, düzey, dil ve finansmana göre program bulun.",
+  "tr4": "Sorunuz mu var? Önce buraya bakın. Üniversiteler ve konut acenteleri de burada.",
+  "tr5": "Hâlâ takıldınız mı? Bize formu veya bir WhatsApp mesajı gönderin.",
+  "tDone": "Bitti"
  }
 };
 
@@ -5044,6 +5220,53 @@ class Component extends DCLogic {
     };
   }
 
+  // Tour for first-time visitors: points at each menu item. Opens only when asked.
+  startTour(T) {
+    if (this._tourEnd) this._tourEnd();
+    const stops = [["route", T.nRoute, T.tr1], ["steps", T.nStepsT, T.tr2], ["programs", T.nL3, T.tr3], ["questions", T.nQ, T.tr4], ["help", T.nHelp, T.tr5]];
+    const find = (k) => [...document.querySelectorAll('.n-tabs a[href="#' + k + '"], .n-hdr nav a[href="#' + k + '"], .n-rows a[href="#' + k + '"]')].find(a => a.getClientRects().length);
+    const add = (tag, id) => { const el = document.createElement(tag); el.id = id; document.body.appendChild(el); return el; };
+    const shade = add("div", "tour-shade"), hole = add("div", "tour-hole"), tip = add("div", "tour-tip");
+    tip.className = "n"; tip.lang = this.state.lang; tip.dir = this.state.lang === "ur" ? "rtl" : "ltr";
+    tip.setAttribute("role", "dialog"); tip.setAttribute("aria-modal", "true"); tip.setAttribute("aria-labelledby", "tour-h");
+    tip.innerHTML = '<small></small><h3 id="tour-h"></h3><p></p><div class="act"><button type="button" id="tour-x"></button><button type="button" class="n-btn" id="tour-n"></button></div>';
+    const q = (x) => tip.querySelector(x), next = q("#tour-n"), close = q("#tour-x");
+    let at = 0;
+    const place = () => {
+      const el = find(stops[at][0]);
+      if (!el) return end();
+      const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+      Object.assign(hole.style, { left: r.left - 4 + "px", top: r.top - 4 + "px", width: r.width + 8 + "px", height: r.height + 8 + "px" });
+      tip.style.left = Math.max(16, Math.min(window.innerWidth - w - 16, r.left + r.width / 2 - w / 2)) + "px";
+      tip.style.top = (r.bottom + h + 30 < window.innerHeight ? r.bottom + 18 : Math.max(16, r.top - h - 18)) + "px";
+    };
+    const show = (i) => {
+      if (i >= stops.length) return end();
+      at = i;
+      q("small").textContent = (i + 1) + " / " + stops.length; q("h3").textContent = stops[i][1]; q("p").textContent = stops[i][2];
+      close.textContent = T.askClose2; next.textContent = i === stops.length - 1 ? T.tDone : T.continue;
+      const el = find(stops[i][0]);
+      if (el && el.closest(".n-rows")) el.scrollIntoView({ block: "center", behavior: "instant" });
+      place(); next.focus({ preventScroll: true });
+    };
+    const key = (e) => {
+      if (e.key === "Escape") end();
+      if (e.key === "Tab") { e.preventDefault(); (document.activeElement === next ? close : next).focus(); }
+    };
+    const end = () => {
+      [shade, hole, tip].forEach(x => x.remove());
+      window.removeEventListener("resize", place); window.removeEventListener("scroll", place);
+      window.removeEventListener("hashchange", end); document.removeEventListener("keydown", key);
+      this._tourEnd = null;
+      const b = document.getElementById("tour-go"); if (b) b.focus({ preventScroll: true });
+    };
+    this._tourEnd = end;
+    next.onclick = () => show(at + 1); close.onclick = end;
+    window.addEventListener("resize", place); window.addEventListener("scroll", place, { passive: true });
+    window.addEventListener("hashchange", end); document.addEventListener("keydown", key);
+    show(0);
+  }
+
   newVals(view) {
     const s = this.state, T = Object.assign({}, Component.STR.en, Component.NEW.en, Component.STR[s.lang] || {}, Component.NEW[s.lang] || {});
     const own = !!Component.LES[s.lang], les = Component.LES[own ? s.lang : "en"], L = les.ui;
@@ -5058,6 +5281,7 @@ class Component extends DCLogic {
     const k = s.routeK || "abroad", a = les.routes[k];
     const n = s.stepN || 1, x = les.steps[n - 1], name = (i) => T["nS" + i];
     return {
+      tour: () => this.startTour(T),
       nav: tabs.slice(0, 3).concat(item("programs", T.nProg, ""), tabs.slice(3)), tabs, L,
       hdrCls: view === "apply" || view === "programs" ? "flow" : "", enOnly: !own, lesLang: own ? s.lang : "en",
       closed: this.cycle().state !== "open",
